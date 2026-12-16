@@ -1,0 +1,150 @@
+{
+  "sites": {
+    "start": [
+      466.00120091412833,
+      -1107.5299029768926,
+      "North Coast Run dispatch"
+    ],
+    "pickup": [
+      469.1094441007868,
+      -1109.4686520569849,
+      "Board the quarry pickup and stop to load"
+    ],
+    "quarry": [
+      574.8560436980027,
+      -1153.2428798804503,
+      "Take Quarry Road to the service junction"
+    ],
+    "pine": [
+      23.454453254650172,
+      -1145.0666918888305,
+      "Reach Pine Coast Highway"
+    ],
+    "transfer": [
+      -188.26322988728103,
+      -1483.6829079460683,
+      "Stop at the North Headland transfer"
+    ],
+    "choose": [
+      -188.26322988728103,
+      -1483.6829079460683,
+      "J \u00b7 Helicopter / Shift + J \u00b7 Boat"
+    ],
+    "deliver": [
+      122.47959564421147,
+      -1428.8189110856724,
+      "Take the cargo to Beacon Depot on foot"
+    ],
+    "garage": [
+      -104.71594388700335,
+      -825.0010629277626,
+      "Pinecrest Garage"
+    ],
+    "boat_board": [
+      -185.74243901755645,
+      -1542.8303646927725,
+      "Board the courier boat at the transfer pier"
+    ],
+    "boat_cross": [
+      58.90604706005612,
+      -1584.2357903934287,
+      "Pass the offshore buoy"
+    ],
+    "boat_arrive": [
+      158.1180831398725,
+      -1469.6825839090322,
+      "Slow to a stop alongside Beacon Pier"
+    ],
+    "helicopter_cross": [
+      -42.16610747557014,
+      -1586.7626965223794,
+      "Fly through the coastal gate \u00b7 46 m",
+      46
+    ],
+    "helicopter_board": [
+      -197.82514666905752,
+      -1505.8825254207102,
+      "Board at North Head Flight Pad"
+    ],
+    "helicopter_arrive": [
+      176.9714045367748,
+      -1422.9296258681147,
+      "Beacon Landing Pad"
+    ],
+    "boat_round_west": [
+      -163,
+      -1626,
+      "Round the headland at the west buoy"
+    ],
+    "boat_round_north": [
+      13,
+      -1626,
+      "Keep north of the cape to the second buoy"
+    ]
+  },
+  "rides": {
+    "land": {
+      "id": "ncr-quarry-truck",
+      "asset": "res://assets/north-coast/pickup-truck.glb",
+      "slug": "pickup-truck",
+      "point": [
+        469.1094441007868,
+        -1109.4686520569849,
+        0
+      ],
+      "yaw": 2.114004703580015,
+      "size": [
+        2.21,
+        1.82,
+        5.3
+      ]
+    },
+    "boat": {
+      "id": "ncr-courier-boat",
+      "asset": "res://assets/north-coast/rigid-inflatable-boat.glb",
+      "slug": "rigid-inflatable-boat",
+      "point": [
+        -187.51517025014783,
+        -1552.5927240119072,
+        -1.6
+      ],
+      "yaw": 2.9061084664762125,
+      "size": [
+        3.263,
+        5.032,
+        9.961
+      ]
+    },
+    "helicopter": {
+      "id": "aircraft-north-transfer-air",
+      "asset": "res://assets/north-coast/light-helicopter.glb",
+      "slug": "light-helicopter",
+      "point": [
+        -197.82514666905752,
+        -1505.8825254207102,
+        0
+      ],
+      "yaw": -0.06289117352561698,
+      "size": [
+        9.073,
+        3.165,
+        9.886
+      ]
+    }
+  },
+  "awards": {
+    "boat": 1250,
+    "helicopter": 1100
+  },
+  "order": {
+    "pickup": 1,
+    "quarry": 2,
+    "pine": 3,
+    "transfer": 4,
+    "choose": 5,
+    "board": 6,
+    "cross": 7,
+    "arrive": 8,
+    "deliver": 9
+  }
+}

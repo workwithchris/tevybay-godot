@@ -1,0 +1,54 @@
+{
+  "kept": [
+    [
+      "abandoned-saltwick-9-scrap-shanty",
+      "-2_4",
+      0.3834
+    ],
+    [
+      "abandoned-saltwick-0-abandoned-fuel-station",
+      "-3_3",
+      0.3978
+    ],
+    [
+      "abandoned-saltwick-4-ruined-apartment-shell",
+      "-3_4",
+      2.189
+    ],
+    [
+      "saltwick-last-light-lookout",
+      "-3_4",
+      0.3213
+    ],
+    [
+      "abandoned-saltwick-6-ruined-colonnade",
+      "-3_4",
+      0.384
+    ],
+    [
+      "abandoned-saltwick-2-ruined-apartment-shell",
+      "-4_3",
+      0.3112
+    ],
+    [
+      "abandoned-saltwick-7-scrap-shanty",
+      "-4_3",
+      0.8635
+    ],
+    [
+      "abandoned-saltwick-8-scrap-shanty",
+      "-4_4",
+      1.5001
+    ]
+  ],
+  "deferred": [
+    [
+      "abandoned-saltwick-1-roadside-motel",
+      "abandoned-saltwick-1-roadside-motel intrudes on the road or sidewalk at -175.74, 414.66"
+    ],
+    [
+      "abandoned-saltwick-5-village-church",
+      "protected building or nonstandard footprint"
+    ]
+  ]
+}

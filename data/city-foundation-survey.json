@@ -1,0 +1,5951 @@
+{
+  "summary": {
+    "count": 297,
+    "greater_than_2m": 137,
+    "greater_than_4m": 45,
+    "protected_walk_in": 2,
+    "sectors": 96
+  },
+  "lots": [
+    {
+      "sector": "-1_-10",
+      "id": "bldg_546",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -79.105,
+        34.216,
+        -938.075
+      ],
+      "yaw": 2.983,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.832847867399116
+      }
+    },
+    {
+      "sector": "-1_-10",
+      "id": "bldg_547",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -41.09,
+        29.817,
+        -957.601
+      ],
+      "yaw": 2.919,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 3.2994621149120116
+      }
+    },
+    {
+      "sector": "-1_-10",
+      "id": "bldg_549",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -48.849,
+        18.604,
+        -916.002
+      ],
+      "yaw": -0.129,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 4.288023234194145
+      }
+    },
+    {
+      "sector": "-1_-10",
+      "id": "town-village-house_1935",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -2.234,
+        15.288,
+        -904.093
+      ],
+      "yaw": -0.234,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.6362480081595665
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-red-cottage-3",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -89.018,
+        52.212,
+        -1122.322
+      ],
+      "yaw": 1.299,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.8876396781921576
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-village-house-4",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -48.656,
+        56.465,
+        -1147.769
+      ],
+      "yaw": 0.912,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.487769091264732
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-timber-frame-house-11",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -48.619,
+        52.284,
+        -1108.782
+      ],
+      "yaw": -2.405,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.2770774863843508
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-red-cottage-24",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -6.854,
+        50.479,
+        -1192.732
+      ],
+      "yaw": -2.502,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.2151068628002546
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-timber-frame-house-6",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -7.752,
+        58.371,
+        -1147.086
+      ],
+      "yaw": 0.604,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 2.243854569995863
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-village-shop-12",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -6.891,
+        56.606,
+        -1106.408
+      ],
+      "yaw": -1.077,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.3829835002415383
+      }
+    },
+    {
+      "sector": "-1_-12",
+      "id": "north-workshop-building-23",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        -27.377,
+        58.294,
+        -1155.193
+      ],
+      "yaw": 1.529,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 3.727571223175632
+      }
+    },
+    {
+      "sector": "-1_-13",
+      "id": "district-pinecrest-back-1-6",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -82.401,
+        35.113,
+        -1287.591
+      ],
+      "yaw": -2.923,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.8271919822547644
+      }
+    },
+    {
+      "sector": "-1_-13",
+      "id": "north-pinecrest-garage",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        -46.137,
+        46.85,
+        -1243.587
+      ],
+      "yaw": 0.761,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 4.519650282844267
+      }
+    },
+    {
+      "sector": "-1_-13",
+      "id": "north-pinecrest-diner",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -87.699,
+        48.132,
+        -1211.444
+      ],
+      "yaw": 1.009,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 4.162382857100105
+      }
+    },
+    {
+      "sector": "-1_-13",
+      "id": "district-pinecrest--1-9",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -21.745,
+        51.8,
+        -1229.941
+      ],
+      "yaw": 0.677,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.892839893106969
+      }
+    },
+    {
+      "sector": "-1_-13",
+      "id": "district-pinecrest--1-10",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -4.231,
+        54.71,
+        -1222.022
+      ],
+      "yaw": 0.594,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.1534880716875615
+      }
+    },
+    {
+      "sector": "-1_-13",
+      "id": "district-pinecrest--1-11",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -4.079,
+        55.651,
+        -1237.456
+      ],
+      "yaw": 0.563,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 0.7397168312892959
+      }
+    },
+    {
+      "sector": "-1_-14",
+      "id": "north-roadside-diner-32",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -62.179,
+        33.816,
+        -1337.644
+      ],
+      "yaw": -0.03,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.908873045887479
+      }
+    },
+    {
+      "sector": "-1_-14",
+      "id": "north-workshop-building-37",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        -52.221,
+        36.676,
+        -1303.433
+      ],
+      "yaw": -2.892,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 3.577716488756212
+      }
+    },
+    {
+      "sector": "-1_-14",
+      "id": "north-village-church-33",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        -34.383,
+        38.566,
+        -1346.956
+      ],
+      "yaw": -0.065,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 3.988631141114894
+      }
+    },
+    {
+      "sector": "-1_-14",
+      "id": "north-workshop-building-34",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        -5.799,
+        42.716,
+        -1342.298
+      ],
+      "yaw": -0.105,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 4.270091060066116
+      }
+    },
+    {
+      "sector": "-1_-14",
+      "id": "north-hay-barn-38",
+      "asset": "res://assets/world/hay-barn.glb",
+      "position": [
+        -24.582,
+        40.262,
+        -1308.038
+      ],
+      "yaw": -2.896,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 18.75,
+        "length": 17.5,
+        "top": 0.025,
+        "depth": 3.2838263187447767
+      }
+    },
+    {
+      "sector": "-1_-19",
+      "id": "north-site-cabins-46",
+      "asset": "res://assets/world/site-cabins.glb",
+      "position": [
+        -68.984,
+        21.789,
+        -1823.545
+      ],
+      "yaw": 2.139,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.056,
+        "length": 3.905,
+        "top": 0.025,
+        "depth": 3.053142904156455
+      }
+    },
+    {
+      "sector": "-1_-6",
+      "id": "bldg_778",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        -51.115,
+        1.253,
+        -577.683
+      ],
+      "yaw": -0.004,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 1.69867392788063
+      }
+    },
+    {
+      "sector": "-1_-7",
+      "id": "bldg_761",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -1.797,
+        4.139,
+        -697.604
+      ],
+      "yaw": -0.258,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.9824941666654072
+      }
+    },
+    {
+      "sector": "-1_-7",
+      "id": "bldg_777",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -16.942,
+        1.473,
+        -628.758
+      ],
+      "yaw": 2.997,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.083613680890901
+      }
+    },
+    {
+      "sector": "-1_-8",
+      "id": "bldg_564",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -81.988,
+        3.093,
+        -794.898
+      ],
+      "yaw": 0.016,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 3.740430405423851
+      }
+    },
+    {
+      "sector": "-1_-8",
+      "id": "bldg_758",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -16.955,
+        2.291,
+        -748.881
+      ],
+      "yaw": 2.933,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.7588457169621556
+      }
+    },
+    {
+      "sector": "-1_-8",
+      "id": "bldg_760",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -28.148,
+        0.928,
+        -703.116
+      ],
+      "yaw": -0.258,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.0435979564403732
+      }
+    },
+    {
+      "sector": "-1_-9",
+      "id": "bldg_548",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -85.02,
+        23.758,
+        -893.976
+      ],
+      "yaw": -0.08,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 5.30351481882929
+      }
+    },
+    {
+      "sector": "-1_-9",
+      "id": "bldg_562",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        -84.572,
+        17.962,
+        -833.926
+      ],
+      "yaw": -3.063,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 7.50711147660364
+      }
+    },
+    {
+      "sector": "-1_-9",
+      "id": "bldg_563",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        -51.757,
+        12.724,
+        -854.496
+      ],
+      "yaw": -3.124,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 6.31006584612968
+      }
+    },
+    {
+      "sector": "-1_-9",
+      "id": "bldg_565",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -51.114,
+        2.5,
+        -813.265
+      ],
+      "yaw": -0.017,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.8337655354276112
+      }
+    },
+    {
+      "sector": "-2_-11",
+      "id": "neighborhood-life-pinecrest-switchback-house",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -195.872,
+        40.847,
+        -1038.607
+      ],
+      "yaw": 1.006,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.097211339511705
+      }
+    },
+    {
+      "sector": "-2_-11",
+      "id": "neighborhood-life-pinecrest-switchback-shed",
+      "asset": "res://assets/tool-shed.glb",
+      "position": [
+        -159.787,
+        40.468,
+        -1016.879
+      ],
+      "yaw": -1.987,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.56,
+        "length": 3.41,
+        "top": 0.025,
+        "depth": 0.6867710890579958
+      }
+    },
+    {
+      "sector": "-2_-11",
+      "id": "district-mill-lane--1-7",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -171.097,
+        54.96,
+        -1090.295
+      ],
+      "yaw": 2.125,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.3973697986181985
+      }
+    },
+    {
+      "sector": "-2_-11",
+      "id": "district-switchback-1-5",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -130.184,
+        44.803,
+        -1035.579
+      ],
+      "yaw": -1.961,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.1667672249461853
+      }
+    },
+    {
+      "sector": "-2_-11",
+      "id": "district-switchback-1-6",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -116.201,
+        45.392,
+        -1056.336
+      ],
+      "yaw": -1.912,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.2323617685778858
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "district-mill-lane-1-1",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -193.712,
+        50.271,
+        -1187.346
+      ],
+      "yaw": -1.236,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.681360910990735
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "north-village-shop-18",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -154.22,
+        60.277,
+        -1143.073
+      ],
+      "yaw": 0.896,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.8894125808631668
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "district-mill-lane-1-2",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -191.663,
+        53.816,
+        -1170.097
+      ],
+      "yaw": -1.216,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.604091154102074
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "district-mill-lane-1-3",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -184.278,
+        56.269,
+        -1155.204
+      ],
+      "yaw": -1.143,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.2888247476600272
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "district-mill-lane-1-4",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -175.679,
+        58.811,
+        -1141.609
+      ],
+      "yaw": -1.065,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.3249524357645979
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "north-roadside-diner-19",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -126.926,
+        55.587,
+        -1183.942
+      ],
+      "yaw": 0.866,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 2.854008042614259
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "district-pinecrest--1-2",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -132.452,
+        57.764,
+        -1162.383
+      ],
+      "yaw": 1.017,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.5396435913067326
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "district-pinecrest-1-1",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -124.933,
+        58.898,
+        -1135.621
+      ],
+      "yaw": -1.839,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 0.9748188251683366
+      }
+    },
+    {
+      "sector": "-2_-12",
+      "id": "north-pinecrest-general-store",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -105.587,
+        54.006,
+        -1188.058
+      ],
+      "yaw": 1.127,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": -0.47,
+        "width": 14,
+        "length": 9.05,
+        "top": 0.025,
+        "depth": 2.1130499135533904
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "north-red-cottage-29",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -188.104,
+        44.663,
+        -1233.516
+      ],
+      "yaw": 0.109,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.4502509926357654
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "north-village-house-30",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -152.738,
+        40.815,
+        -1260.236
+      ],
+      "yaw": 0.073,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.762191883507302
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "north-timber-frame-house-35",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -175.411,
+        46.128,
+        -1205.76
+      ],
+      "yaw": -2.975,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.9374868422052303
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "district-mill-lane-1-0",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -198.399,
+        47.213,
+        -1203.809
+      ],
+      "yaw": -1.285,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.1330728081145143
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "north-village-shop-36",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -140.679,
+        40.93,
+        -1231.345
+      ],
+      "yaw": -2.948,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.1790361362788726
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "north-timber-frame-house-31",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -124.031,
+        35.091,
+        -1284.505
+      ],
+      "yaw": 0.06,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.485328843829593
+      }
+    },
+    {
+      "sector": "-2_-13",
+      "id": "district-pinecrest-back-1-4",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -116.521,
+        36.264,
+        -1256.664
+      ],
+      "yaw": -2.943,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.4660175478164255
+      }
+    },
+    {
+      "sector": "-2_-14",
+      "id": "north-roadside-diner-50",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -117.709,
+        37.097,
+        -1329.731
+      ],
+      "yaw": 2.336,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 3.3892510648724343
+      }
+    },
+    {
+      "sector": "-2_-7",
+      "id": "bldg_407",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -176.043,
+        14.672,
+        -657.683
+      ],
+      "yaw": 2.837,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.1080912959124944
+      }
+    },
+    {
+      "sector": "-2_-7",
+      "id": "bldg_409",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -195.55,
+        9.573,
+        -611.86
+      ],
+      "yaw": -0.488,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.9455925316678613
+      }
+    },
+    {
+      "sector": "-2_-7",
+      "id": "bldg_410",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -157.257,
+        4.373,
+        -629.076
+      ],
+      "yaw": -0.378,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.935353630741569
+      }
+    },
+    {
+      "sector": "-2_-7",
+      "id": "bldg_408",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        -137.132,
+        4.485,
+        -684.393
+      ],
+      "yaw": 4.465,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 4.477809801125765
+      }
+    },
+    {
+      "sector": "-2_-7",
+      "id": "bldg_583",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -103.645,
+        2.006,
+        -668.68
+      ],
+      "yaw": -0.291,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.5343233248414965
+      }
+    },
+    {
+      "sector": "-2_-8",
+      "id": "bldg_392",
+      "asset": "res://assets/world/school-building.glb",
+      "position": [
+        -151.248,
+        11.913,
+        -753.403
+      ],
+      "yaw": -0.899,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 42.6,
+        "length": 24.34,
+        "top": 0.025,
+        "depth": 6.136621317949199
+      }
+    },
+    {
+      "sector": "-2_-9",
+      "id": "bldg_376",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        -169.366,
+        12.076,
+        -860.07
+      ],
+      "yaw": 2.987,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 4.352815217247748
+      }
+    },
+    {
+      "sector": "-2_-9",
+      "id": "bldg_378",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -175.265,
+        8.607,
+        -817.143
+      ],
+      "yaw": -0.065,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 3.7791093360225894
+      }
+    },
+    {
+      "sector": "-2_-9",
+      "id": "town-village-house_1912",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -160.401,
+        12.821,
+        -817.839
+      ],
+      "yaw": -0.02,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.7927354338445558
+      }
+    },
+    {
+      "sector": "-2_-9",
+      "id": "north-fuel-station-40",
+      "asset": "res://assets/fuel-station.glb",
+      "position": [
+        -165.205,
+        14.292,
+        -867.082
+      ],
+      "yaw": 2.167,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 16.2,
+        "length": 12.95,
+        "top": 0.025,
+        "depth": 3.990690154126848
+      }
+    },
+    {
+      "sector": "-2_-9",
+      "id": "bldg_377",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        -134.131,
+        23.808,
+        -887.933
+      ],
+      "yaw": 3.004,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 4.0984061443535404
+      }
+    },
+    {
+      "sector": "-2_-9",
+      "id": "bldg_379",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -139.373,
+        17.261,
+        -843.801
+      ],
+      "yaw": -0.056,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.7466514740144568
+      }
+    },
+    {
+      "sector": "-2_4",
+      "id": "abandoned-saltwick-1-roadside-motel",
+      "asset": "res://assets/world/roadside-motel.glb",
+      "position": [
+        -193.268,
+        2.615,
+        400.64
+      ],
+      "yaw": -0.165,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 40.65,
+        "length": 20.14,
+        "top": 0.025,
+        "depth": 1.0630764439470923
+      }
+    },
+    {
+      "sector": "-2_4",
+      "id": "abandoned-saltwick-5-village-church",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        -167.449,
+        2.463,
+        436.172
+      ],
+      "yaw": -2.935,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 1.195198706377039
+      }
+    },
+    {
+      "sector": "-2_4",
+      "id": "abandoned-saltwick-9-scrap-shanty",
+      "asset": "res://assets/world/scrap-shanty.glb",
+      "position": [
+        -192.393,
+        2.092,
+        487.42
+      ],
+      "yaw": -3.037,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 5.52,
+        "length": 6.786,
+        "top": 0.025,
+        "depth": 0.6788717265403397
+      }
+    },
+    {
+      "sector": "-3_-11",
+      "id": "neighborhood-life-pinecrest-switchback-cottage",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -227.562,
+        35.926,
+        -1027.495
+      ],
+      "yaw": 0.857,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.4477560717368652
+      }
+    },
+    {
+      "sector": "-3_-12",
+      "id": "district-mill-lane--1-0",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -229.557,
+        47.934,
+        -1199.493
+      ],
+      "yaw": 1.569,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.0661311302361167
+      }
+    },
+    {
+      "sector": "-3_-12",
+      "id": "district-mill-lane--1-1",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -228.553,
+        51.006,
+        -1181.49
+      ],
+      "yaw": 1.578,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.7642505293509025
+      }
+    },
+    {
+      "sector": "-3_-12",
+      "id": "district-mill-lane--1-2",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -221.22,
+        53.572,
+        -1163.727
+      ],
+      "yaw": 1.641,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.2792267689846986
+      }
+    },
+    {
+      "sector": "-3_-12",
+      "id": "district-mill-lane--1-3",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -217.741,
+        54.898,
+        -1146.008
+      ],
+      "yaw": 1.674,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 0.9522460674072415
+      }
+    },
+    {
+      "sector": "-3_-12",
+      "id": "district-mill-lane--1-4",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -207.138,
+        57.233,
+        -1129.6
+      ],
+      "yaw": 1.78,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.3509649197254694
+      }
+    },
+    {
+      "sector": "-3_-14",
+      "id": "north-hay-barn-49",
+      "asset": "res://assets/world/hay-barn.glb",
+      "position": [
+        -251.105,
+        43.177,
+        -1370.203
+      ],
+      "yaw": 1.436,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 18.75,
+        "length": 17.5,
+        "top": 0.025,
+        "depth": 4.854556372616339
+      }
+    },
+    {
+      "sector": "-3_-18",
+      "id": "north-scrap-wall-lookout-47",
+      "asset": "res://assets/world/scrap-wall-lookout.glb",
+      "position": [
+        -276.822,
+        37.075,
+        -1743.632
+      ],
+      "yaw": -2.351,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 2.2,
+        "length": 2.25,
+        "top": 0.025,
+        "depth": 1.2166406155783647
+      }
+    },
+    {
+      "sector": "-3_-7",
+      "id": "bldg_269",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        -262.739,
+        16.195,
+        -629.384
+      ],
+      "yaw": 2.532,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 4.150195075756135
+      }
+    },
+    {
+      "sector": "-3_-8",
+      "id": "bldg_253",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -264.459,
+        22.34,
+        -746.26
+      ],
+      "yaw": -2.997,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.1233460875879404
+      }
+    },
+    {
+      "sector": "-3_-8",
+      "id": "bldg_255",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        -258.231,
+        20.936,
+        -702.186
+      ],
+      "yaw": 0.044,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 4.468010296309657
+      }
+    },
+    {
+      "sector": "-3_-8",
+      "id": "bldg_254",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -227.257,
+        15.158,
+        -742.406
+      ],
+      "yaw": -2.995,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 3.4365824813600057
+      }
+    },
+    {
+      "sector": "-3_-8",
+      "id": "bldg_256",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -222.141,
+        17.558,
+        -703.32
+      ],
+      "yaw": 0.047,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.7762917827494986
+      }
+    },
+    {
+      "sector": "-3_3",
+      "id": "abandoned-saltwick-0-abandoned-fuel-station",
+      "asset": "res://assets/world/abandoned-fuel-station.glb",
+      "position": [
+        -261.517,
+        2.896,
+        375.103
+      ],
+      "yaw": -0.311,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.734,
+        "length": 12.722,
+        "top": 0.025,
+        "depth": 0.5945225076821066
+      }
+    },
+    {
+      "sector": "-3_4",
+      "id": "abandoned-saltwick-4-ruined-apartment-shell",
+      "asset": "res://assets/world/ruined-apartment-shell.glb",
+      "position": [
+        -288.445,
+        4.92,
+        410.276
+      ],
+      "yaw": 2.499,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 21.725,
+        "length": 17.727,
+        "top": 0.025,
+        "depth": 2.559831979649399
+      }
+    },
+    {
+      "sector": "-3_4",
+      "id": "saltwick-last-light-lookout",
+      "asset": "res://assets/world/scrap-wall-lookout.glb",
+      "position": [
+        -295.882,
+        5.711,
+        431.613
+      ],
+      "yaw": 0.934,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 2.2,
+        "length": 2.25,
+        "top": 0.025,
+        "depth": 0.57364446605895
+      }
+    },
+    {
+      "sector": "-3_4",
+      "id": "abandoned-saltwick-6-ruined-colonnade",
+      "asset": "res://assets/world/ruined-colonnade.glb",
+      "position": [
+        -203.532,
+        2.768,
+        451.136
+      ],
+      "yaw": -2.936,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 27.446,
+        "length": 12.814,
+        "top": 0.025,
+        "depth": 0.5858241843541356
+      }
+    },
+    {
+      "sector": "-4_-1",
+      "id": "bldg_218",
+      "asset": "res://assets/fuel-station.glb",
+      "position": [
+        -370.3,
+        4.216,
+        -69.9
+      ],
+      "yaw": 3.142,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 16.2,
+        "length": 12.95,
+        "top": 0.025,
+        "depth": 4.107209815053393
+      }
+    },
+    {
+      "sector": "-4_-1",
+      "id": "bldg_220",
+      "asset": "res://assets/boathouse.glb",
+      "position": [
+        -370.3,
+        3.673,
+        -30.1
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 8.568,
+        "top": 0.025,
+        "depth": 2.0531190714358174
+      }
+    },
+    {
+      "sector": "-4_-6",
+      "id": "regional-west-bluff-1-1",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -388.267,
+        0.174,
+        -599.98
+      ],
+      "yaw": -1.409,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 0.4978906987699494
+      }
+    },
+    {
+      "sector": "-4_-7",
+      "id": "bldg_147",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -366.789,
+        1.505,
+        -661.146
+      ],
+      "yaw": 4.259,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.4804092097530337
+      }
+    },
+    {
+      "sector": "-4_-7",
+      "id": "bldg_149",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -355.023,
+        6.014,
+        -616.221
+      ],
+      "yaw": -0.652,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.6358100100736555
+      }
+    },
+    {
+      "sector": "-4_-8",
+      "id": "bldg_127",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        -336.195,
+        8.354,
+        -734.654
+      ],
+      "yaw": -2.969,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 6.168443854095831
+      }
+    },
+    {
+      "sector": "-4_3",
+      "id": "abandoned-saltwick-2-ruined-apartment-shell",
+      "asset": "res://assets/world/ruined-apartment-shell.glb",
+      "position": [
+        -302.283,
+        2.892,
+        350.011
+      ],
+      "yaw": -0.239,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 21.725,
+        "length": 17.727,
+        "top": 0.025,
+        "depth": 0.5704049996200954
+      }
+    },
+    {
+      "sector": "-4_3",
+      "id": "abandoned-saltwick-7-scrap-shanty",
+      "asset": "res://assets/world/scrap-shanty.glb",
+      "position": [
+        -311.29,
+        4.709,
+        393.03
+      ],
+      "yaw": -2.908,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 5.52,
+        "length": 6.786,
+        "top": 0.025,
+        "depth": 0.77234846082417
+      }
+    },
+    {
+      "sector": "-4_4",
+      "id": "abandoned-saltwick-8-scrap-shanty",
+      "asset": "res://assets/world/scrap-shanty.glb",
+      "position": [
+        -301.918,
+        3.845,
+        436.061
+      ],
+      "yaw": 0.957,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 5.52,
+        "length": 6.786,
+        "top": 0.025,
+        "depth": 1.8922095582888
+      }
+    },
+    {
+      "sector": "-5_-1",
+      "id": "bldg_219",
+      "asset": "res://assets/fuel-station.glb",
+      "position": [
+        -409.7,
+        2.448,
+        -30.1
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 16.2,
+        "length": 12.95,
+        "top": 0.025,
+        "depth": 2.935840635000843
+      }
+    },
+    {
+      "sector": "-5_-9",
+      "id": "bldg_13",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        -416.433,
+        63.928,
+        -841.356
+      ],
+      "yaw": 3.054,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 14.796078333630772
+      }
+    },
+    {
+      "sector": "-5_-9",
+      "id": "bldg_15",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        -421.838,
+        7.286,
+        -801.076
+      ],
+      "yaw": -0.047,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 7.827674416889765
+      }
+    },
+    {
+      "sector": "-5_1",
+      "id": "town-village-shop_2089",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -499.608,
+        0.194,
+        150.363
+      ],
+      "yaw": 1.576,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 0.5231792990339366
+      }
+    },
+    {
+      "sector": "-5_1",
+      "id": "town-roadside-diner_2090",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -489.319,
+        1.267,
+        173.276
+      ],
+      "yaw": 1.592,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.5169869586485032
+      }
+    },
+    {
+      "sector": "-5_1",
+      "id": "town-noodle-shop_2092",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        -486.212,
+        2.474,
+        196.213
+      ],
+      "yaw": 1.605,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.1544627087755606
+      }
+    },
+    {
+      "sector": "-5_2",
+      "id": "town-corner-shop-block_2093",
+      "asset": "res://assets/corner-shop-block.glb",
+      "position": [
+        -489.501,
+        3.041,
+        219.424
+      ],
+      "yaw": 1.603,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.02,
+        "length": 20.4,
+        "top": 0.025,
+        "depth": 2.5870048009346416
+      }
+    },
+    {
+      "sector": "-6_-1",
+      "id": "palm-construction-109-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -539.36,
+        1.94,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.48699059390165234
+      }
+    },
+    {
+      "sector": "-6_-1",
+      "id": "palm-construction-111-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -535.72,
+        1.628,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.4927707381137039
+      }
+    },
+    {
+      "sector": "-6_-1",
+      "id": "palm-construction-113-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -532.08,
+        1.297,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.5035924012924267
+      }
+    },
+    {
+      "sector": "-6_-1",
+      "id": "palm-construction-115-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -528.44,
+        0.952,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.5054373246519334
+      }
+    },
+    {
+      "sector": "-6_-1",
+      "id": "palm-construction-117-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -524.8,
+        0.602,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.4627993280156649
+      }
+    },
+    {
+      "sector": "-6_0",
+      "id": "palm-construction-16-site-cabins",
+      "asset": "res://assets/world/site-cabins.glb",
+      "position": [
+        -533,
+        1.471,
+        12
+      ],
+      "yaw": 3.142,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.056,
+        "length": 3.905,
+        "top": 0.025,
+        "depth": 0.879534618573755
+      }
+    },
+    {
+      "sector": "-6_0",
+      "id": "palm-construction-17-site-cabins",
+      "asset": "res://assets/world/site-cabins.glb",
+      "position": [
+        -532,
+        1.441,
+        20
+      ],
+      "yaw": 3.142,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.056,
+        "length": 3.905,
+        "top": 0.025,
+        "depth": 0.8689815774469051
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "roadside-motel_1752",
+      "asset": "res://assets/world/roadside-motel.glb",
+      "position": [
+        -548.419,
+        9.278,
+        181.675
+      ],
+      "yaw": 1.62,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 40.65,
+        "length": 20.14,
+        "top": 0.025,
+        "depth": 3.9153804334146534
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "town-corner-shop-block_2036",
+      "asset": "res://assets/corner-shop-block.glb",
+      "position": [
+        -569.929,
+        2.871,
+        149.63
+      ],
+      "yaw": -2.693,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.02,
+        "length": 20.4,
+        "top": 0.025,
+        "depth": 2.1278847321827032
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "town-village-shop_2037",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -547.48,
+        1.592,
+        145.246
+      ],
+      "yaw": -2.627,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.4804954692386763
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "town-timber-frame-house_2068",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -585.691,
+        3.242,
+        156.645
+      ],
+      "yaw": -1.442,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.6489373332928026
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "town-timber-frame-house_2070",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -582.75,
+        6.616,
+        175.356
+      ],
+      "yaw": -1.416,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.763416134515385
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "town-village-house_2071",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -580.135,
+        8.964,
+        193.958
+      ],
+      "yaw": -1.394,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.2327403907952323
+      }
+    },
+    {
+      "sector": "-6_1",
+      "id": "town-roadside-diner_2039",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -523.9,
+        0.43,
+        144.153
+      ],
+      "yaw": -2.57,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 0.7833070030298369
+      }
+    },
+    {
+      "sector": "-6_2",
+      "id": "town-korean-villa-block_2053",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -576.96,
+        8.661,
+        247.324
+      ],
+      "yaw": -0.256,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 0.9398241813264901
+      }
+    },
+    {
+      "sector": "-6_2",
+      "id": "town-timber-frame-house_2054",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -554.383,
+        8.82,
+        245.71
+      ],
+      "yaw": -0.321,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.2151577561895517
+      }
+    },
+    {
+      "sector": "-6_2",
+      "id": "town-timber-frame-house_2074",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -581.16,
+        9.429,
+        232.185
+      ],
+      "yaw": -1.335,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 0.8035932530502198
+      }
+    },
+    {
+      "sector": "-6_2",
+      "id": "district-palm-lanes-1-4",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -561.779,
+        9.972,
+        220.753
+      ],
+      "yaw": -1.441,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 0.4716830599234131
+      }
+    },
+    {
+      "sector": "-6_2",
+      "id": "town-village-house_2056",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -530.132,
+        6.739,
+        242.331
+      ],
+      "yaw": -0.355,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.5876044048883189
+      }
+    },
+    {
+      "sector": "-6_2",
+      "id": "town-korean-villa-block_2057",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -506.341,
+        3.611,
+        242.128
+      ],
+      "yaw": -0.396,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.187269723746604
+      }
+    },
+    {
+      "sector": "-7_-1",
+      "id": "palm-construction-61-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -634,
+        0.654,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.48830908484597335
+      }
+    },
+    {
+      "sector": "-7_-1",
+      "id": "palm-construction-63-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -630.36,
+        0.973,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.4898338008221186
+      }
+    },
+    {
+      "sector": "-7_-1",
+      "id": "palm-construction-65-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -626.72,
+        1.296,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.49153943262870314
+      }
+    },
+    {
+      "sector": "-7_-1",
+      "id": "palm-construction-67-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -623.08,
+        1.617,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.4911757446137327
+      }
+    },
+    {
+      "sector": "-7_-1",
+      "id": "palm-construction-69-temporary-mesh-fence-panel",
+      "asset": "res://assets/world/temporary-mesh-fence-panel.glb",
+      "position": [
+        -619.44,
+        1.93,
+        -5
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 3.72,
+        "length": 0.7,
+        "top": 0.025,
+        "depth": 0.4794403432098179
+      }
+    },
+    {
+      "sector": "-7_0",
+      "id": "palm-construction-0-concrete-frame-build",
+      "asset": "res://assets/world/concrete-frame-build.glb",
+      "position": [
+        -614,
+        2.28,
+        15
+      ],
+      "yaw": 3.142,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 28.887,
+        "length": 19.935,
+        "top": 0.025,
+        "depth": 1.55125318859093
+      }
+    },
+    {
+      "sector": "-7_0",
+      "id": "palm-construction-3-scaffolding-ground-bay",
+      "asset": "res://assets/world/scaffolding-ground-bay.glb",
+      "position": [
+        -624.3,
+        1.531,
+        28
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 2.74,
+        "length": 2.7,
+        "top": 0.025,
+        "depth": 0.44456181407412365
+      }
+    },
+    {
+      "sector": "-7_0",
+      "id": "palm-construction-4-scaffolding-ground-bay",
+      "asset": "res://assets/world/scaffolding-ground-bay.glb",
+      "position": [
+        -621.6,
+        1.774,
+        28
+      ],
+      "yaw": 0,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 2.74,
+        "length": 2.7,
+        "top": 0.025,
+        "depth": 0.44456388523234813
+      }
+    },
+    {
+      "sector": "-7_1",
+      "id": "town-noodle-shop_2024",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        -686.414,
+        5.668,
+        160.647
+      ],
+      "yaw": -2.923,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.4101621914617424
+      }
+    },
+    {
+      "sector": "-7_1",
+      "id": "town-corner-shop-block_2026",
+      "asset": "res://assets/corner-shop-block.glb",
+      "position": [
+        -663.309,
+        3.744,
+        163.357
+      ],
+      "yaw": -2.917,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.02,
+        "length": 20.4,
+        "top": 0.025,
+        "depth": 2.3898544959298516
+      }
+    },
+    {
+      "sector": "-7_1",
+      "id": "town-village-shop_2027",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -641.595,
+        2.221,
+        156.424
+      ],
+      "yaw": -2.876,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.385853727007794
+      }
+    },
+    {
+      "sector": "-7_1",
+      "id": "town-village-shop_2030",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -618.566,
+        1.993,
+        152.599
+      ],
+      "yaw": -2.823,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.5619690495133562
+      }
+    },
+    {
+      "sector": "-7_1",
+      "id": "town-korean-villa-block_2061",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -615.988,
+        7.206,
+        182.04
+      ],
+      "yaw": 1.803,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.067546604140019
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-timber-frame-house_2044",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -685.404,
+        8.993,
+        285.009
+      ],
+      "yaw": -0.166,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.7951008188255808
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-village-house_2046",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -664.799,
+        6.611,
+        279.12
+      ],
+      "yaw": -0.155,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.887080414657762
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-korean-villa-block_2047",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -643.806,
+        4.676,
+        271.833
+      ],
+      "yaw": -0.164,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.129443016139028
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "district-palm-lanes--1-2",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -630.895,
+        12.553,
+        202.457
+      ],
+      "yaw": 1.849,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.82496478330071
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "district-palm-lanes--1-3",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -630.15,
+        14.222,
+        221.177
+      ],
+      "yaw": 1.89,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.5519611269696725
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "district-palm-lanes--1-4",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        -629.612,
+        11.883,
+        239.755
+      ],
+      "yaw": 1.927,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.302526163981378
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-timber-frame-house_2062",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -613.932,
+        9.26,
+        201.956
+      ],
+      "yaw": 1.847,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.422340468904318
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-timber-frame-house_2048",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -622.617,
+        6.447,
+        265.395
+      ],
+      "yaw": -0.196,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.208181667206436
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-village-house_2063",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -614.437,
+        10.197,
+        222.448
+      ],
+      "yaw": 1.891,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 0.8532625945052932
+      }
+    },
+    {
+      "sector": "-7_2",
+      "id": "town-korean-villa-block_2065",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -615.01,
+        9.175,
+        242.87
+      ],
+      "yaw": 1.93,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.2068025338917052
+      }
+    },
+    {
+      "sector": "-8_1",
+      "id": "town-corner-shop-block_2020",
+      "asset": "res://assets/corner-shop-block.glb",
+      "position": [
+        -748.894,
+        14.76,
+        155.885
+      ],
+      "yaw": -2.854,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.02,
+        "length": 20.4,
+        "top": 0.025,
+        "depth": 3.493721392875501
+      }
+    },
+    {
+      "sector": "-8_1",
+      "id": "town-village-shop_2022",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        -729.223,
+        11.443,
+        157.178
+      ],
+      "yaw": -2.891,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.420927164482043
+      }
+    },
+    {
+      "sector": "-8_1",
+      "id": "town-roadside-diner_2023",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        -708.223,
+        8.44,
+        159.309
+      ],
+      "yaw": -2.916,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 2.476132673320582
+      }
+    },
+    {
+      "sector": "-8_2",
+      "id": "town-timber-frame-house_2040",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        -741.855,
+        15.764,
+        267.904
+      ],
+      "yaw": -0.258,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.4188946380912064
+      }
+    },
+    {
+      "sector": "-8_2",
+      "id": "town-village-house_2042",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        -723.27,
+        14.402,
+        275.793
+      ],
+      "yaw": -0.196,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.6046637852903591
+      }
+    },
+    {
+      "sector": "-8_2",
+      "id": "town-korean-villa-block_2043",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        -704.478,
+        11.826,
+        281.395
+      ],
+      "yaw": -0.168,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.847111444874641
+      }
+    },
+    {
+      "sector": "-8_2",
+      "id": "town-village-church_2232",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        -714.115,
+        24.283,
+        226.459
+      ],
+      "yaw": -3.052,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 3.673137985143385
+      }
+    },
+    {
+      "sector": "0_-10",
+      "id": "bldg_729",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        31.404,
+        27.229,
+        -907.808
+      ],
+      "yaw": -2.333,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 8.720951478051472
+      }
+    },
+    {
+      "sector": "0_-11",
+      "id": "north-roadside-diner-13",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        34.426,
+        60.806,
+        -1073.859
+      ],
+      "yaw": -1.183,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.9301752799081522
+      }
+    },
+    {
+      "sector": "0_-11",
+      "id": "north-roadside-diner-7",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        77.195,
+        64.252,
+        -1071.513
+      ],
+      "yaw": 0.453,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 2.6985587353403826
+      }
+    },
+    {
+      "sector": "0_-11",
+      "id": "north-village-church-14",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        75.94,
+        62.821,
+        -1025.888
+      ],
+      "yaw": -1.198,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 1.829255305077866
+      }
+    },
+    {
+      "sector": "0_-12",
+      "id": "north-village-house-25",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        29.773,
+        55.815,
+        -1167.359
+      ],
+      "yaw": -2.633,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 0.9932495174327062
+      }
+    },
+    {
+      "sector": "0_-12",
+      "id": "north-village-house-21",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        51.892,
+        60.244,
+        -1178.308
+      ],
+      "yaw": 0.462,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.4679019857582027
+      }
+    },
+    {
+      "sector": "0_-12",
+      "id": "district-pinecrest-1-11",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        50.757,
+        58.587,
+        -1140.967
+      ],
+      "yaw": -2.661,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 0.8695928789838463
+      }
+    },
+    {
+      "sector": "0_-12",
+      "id": "north-timber-frame-house-27",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        66.352,
+        59.852,
+        -1127.759
+      ],
+      "yaw": -2.665,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 0.6398424023131668
+      }
+    },
+    {
+      "sector": "0_-13",
+      "id": "north-red-cottage-39",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        4.1,
+        45.799,
+        -1298.296
+      ],
+      "yaw": -2.907,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.4877468571136017
+      }
+    },
+    {
+      "sector": "0_-13",
+      "id": "north-red-cottage-20",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        18.702,
+        58.182,
+        -1211.068
+      ],
+      "yaw": 0.511,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.1000661598603676
+      }
+    },
+    {
+      "sector": "0_-13",
+      "id": "district-pinecrest--1-14",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        39.203,
+        60.275,
+        -1203.927
+      ],
+      "yaw": 0.458,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 3.5400641771718595
+      }
+    },
+    {
+      "sector": "0_-6",
+      "id": "bldg_919",
+      "asset": "res://assets/world/school-building.glb",
+      "position": [
+        39.775,
+        1.328,
+        -580.439
+      ],
+      "yaw": -3.106,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 42.6,
+        "length": 24.34,
+        "top": 0.025,
+        "depth": 1.7766825416926737
+      }
+    },
+    {
+      "sector": "0_-7",
+      "id": "bldg_904",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        36.852,
+        5.663,
+        -673.01
+      ],
+      "yaw": -0.253,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.0980307318527474
+      }
+    },
+    {
+      "sector": "0_-7",
+      "id": "bldg_903",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        72.05,
+        10.857,
+        -681.719
+      ],
+      "yaw": 2.847,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 4.311666618283619
+      }
+    },
+    {
+      "sector": "0_-7",
+      "id": "bldg_905",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        63.202,
+        12.129,
+        -649.257
+      ],
+      "yaw": -0.234,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 5.476718477268404
+      }
+    },
+    {
+      "sector": "0_-8",
+      "id": "bldg_759",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        8.676,
+        5.744,
+        -738.594
+      ],
+      "yaw": 2.911,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.5541158389572611
+      }
+    },
+    {
+      "sector": "0_-8",
+      "id": "bldg_902",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        46.419,
+        6.784,
+        -707.962
+      ],
+      "yaw": 2.868,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 0.770218839780483
+      }
+    },
+    {
+      "sector": "0_-8",
+      "id": "bldg_887",
+      "asset": "res://assets/world/roadside-motel.glb",
+      "position": [
+        80.508,
+        6.538,
+        -753.391
+      ],
+      "yaw": 0.723,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 40.65,
+        "length": 20.14,
+        "top": 0.025,
+        "depth": 1.0869248239930651
+      }
+    },
+    {
+      "sector": "0_-9",
+      "id": "town-village-house_1937",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        17.555,
+        18.138,
+        -891.389
+      ],
+      "yaw": -0.329,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.0528775810851005
+      }
+    },
+    {
+      "sector": "0_-9",
+      "id": "bldg_745",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        8.747,
+        10.959,
+        -825.903
+      ],
+      "yaw": -2.148,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 7.394652020571666
+      }
+    },
+    {
+      "sector": "1_-10",
+      "id": "north-workshop-building-15",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        122.13,
+        64.232,
+        -980.555
+      ],
+      "yaw": -1.138,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 4.754052458728516
+      }
+    },
+    {
+      "sector": "1_-10",
+      "id": "north-hay-barn-16",
+      "asset": "res://assets/world/hay-barn.glb",
+      "position": [
+        170.731,
+        60.385,
+        -953.554
+      ],
+      "yaw": -2.606,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 18.75,
+        "length": 17.5,
+        "top": 0.025,
+        "depth": 3.691620315444897
+      }
+    },
+    {
+      "sector": "1_-11",
+      "id": "north-village-shop-28",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        104.667,
+        62.442,
+        -1085.38
+      ],
+      "yaw": -1.046,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.598958105190265
+      }
+    },
+    {
+      "sector": "1_-11",
+      "id": "north-village-church-9",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        118.877,
+        61.008,
+        -1027.982
+      ],
+      "yaw": 2.104,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 1.62388910471259
+      }
+    },
+    {
+      "sector": "1_-11",
+      "id": "north-workshop-building-10",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        158.427,
+        56.731,
+        -1002.09
+      ],
+      "yaw": 0.725,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 3.2451724651104294
+      }
+    },
+    {
+      "sector": "1_-5",
+      "id": "hero_3",
+      "asset": "res://assets/world/hospital-building.glb",
+      "position": [
+        178.344,
+        2.96,
+        -429.769
+      ],
+      "yaw": 0.818,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 54,
+        "length": 38.5,
+        "top": 0.025,
+        "depth": 3.593576281160872
+      }
+    },
+    {
+      "sector": "1_-6",
+      "id": "bldg_1067",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        122.934,
+        18.673,
+        -525.922
+      ],
+      "yaw": -2.033,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 10.527283380150815
+      }
+    },
+    {
+      "sector": "1_-6",
+      "id": "bldg_1206",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        192.312,
+        29.784,
+        -576.47
+      ],
+      "yaw": 0.002,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.8748643126382065
+      }
+    },
+    {
+      "sector": "1_-6",
+      "id": "bldg_1222",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        198.11,
+        25.184,
+        -526.161
+      ],
+      "yaw": -2.904,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 5.0470908287414185
+      }
+    },
+    {
+      "sector": "1_-7",
+      "id": "bldg_1036",
+      "asset": "res://assets/world/school-building.glb",
+      "position": [
+        156.182,
+        18.266,
+        -691.313
+      ],
+      "yaw": -1.945,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 42.6,
+        "length": 24.34,
+        "top": 0.025,
+        "depth": 10.179971356215827
+      }
+    },
+    {
+      "sector": "1_-7",
+      "id": "bldg_1054",
+      "asset": "res://assets/world/roadside-motel.glb",
+      "position": [
+        125.153,
+        21.099,
+        -614.834
+      ],
+      "yaw": 0.983,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 40.65,
+        "length": 20.14,
+        "top": 0.025,
+        "depth": 5.114812853657608
+      }
+    },
+    {
+      "sector": "1_-7",
+      "id": "bldg_1204",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        195.055,
+        30.817,
+        -611.073
+      ],
+      "yaw": 2.977,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 3.1552472422248785
+      }
+    },
+    {
+      "sector": "1_-9",
+      "id": "bldg_873",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        129.341,
+        22.127,
+        -805.99
+      ],
+      "yaw": -0.872,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 16.524133247072406
+      }
+    },
+    {
+      "sector": "1_4",
+      "id": "abandoned-ironhaven-0-abandoned-warehouse",
+      "asset": "res://assets/world/abandoned-warehouse.glb",
+      "position": [
+        165.902,
+        2.093,
+        457.634
+      ],
+      "yaw": 2.115,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.49,
+        "length": 30.2,
+        "top": 0.025,
+        "depth": 0.7030606169693259
+      }
+    },
+    {
+      "sector": "2_-10",
+      "id": "north-red-cottage-17",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        210.141,
+        55.094,
+        -959.001
+      ],
+      "yaw": -2.4,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.96256030182403
+      }
+    },
+    {
+      "sector": "2_-5",
+      "id": "bldg_1224",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        209.579,
+        17.918,
+        -494.172
+      ],
+      "yaw": 0.459,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.897993287356055
+      }
+    },
+    {
+      "sector": "2_-5",
+      "id": "bldg_1240",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        243.939,
+        12.197,
+        -447.899
+      ],
+      "yaw": -2.356,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 4.089369550396807
+      }
+    },
+    {
+      "sector": "2_-5",
+      "id": "bldg_1241",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        287.26,
+        13.263,
+        -453.065
+      ],
+      "yaw": -2.412,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 2.2608019493039335
+      }
+    },
+    {
+      "sector": "2_-6",
+      "id": "bldg_1207",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        230.604,
+        31.982,
+        -581.196
+      ],
+      "yaw": 0.08,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 3.616956110338066
+      }
+    },
+    {
+      "sector": "2_-6",
+      "id": "bldg_1223",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        240.493,
+        27.815,
+        -531.664
+      ],
+      "yaw": -2.83,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 6.779789912788441
+      }
+    },
+    {
+      "sector": "2_-6",
+      "id": "bldg_1225",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        253.661,
+        19.534,
+        -500.262
+      ],
+      "yaw": 0.486,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.360679750806172
+      }
+    },
+    {
+      "sector": "2_-6",
+      "id": "town-village-house_1977",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        280.103,
+        31.167,
+        -593.096
+      ],
+      "yaw": -1.326,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 3.566266705005977
+      }
+    },
+    {
+      "sector": "2_-6",
+      "id": "town-village-house_1985",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        296.801,
+        23.63,
+        -537.789
+      ],
+      "yaw": -1.379,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.7314819109842814
+      }
+    },
+    {
+      "sector": "2_-7",
+      "id": "bldg_1187",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        240.503,
+        29.416,
+        -693.276
+      ],
+      "yaw": 1.845,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 3.5448762943570005
+      }
+    },
+    {
+      "sector": "2_-7",
+      "id": "bldg_1205",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        231.137,
+        33.382,
+        -616.325
+      ],
+      "yaw": 3.027,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.5225954882383235
+      }
+    },
+    {
+      "sector": "2_-7",
+      "id": "town-korean-villa-block_1973",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        278.285,
+        31.132,
+        -632.64
+      ],
+      "yaw": -1.3,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 3.8651610734256376
+      }
+    },
+    {
+      "sector": "2_-8",
+      "id": "bldg_1020",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        224.864,
+        37.817,
+        -788.856
+      ],
+      "yaw": -0.606,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 4.855765694760483
+      }
+    },
+    {
+      "sector": "2_4",
+      "id": "abandoned-ironhaven-2-boiler-room",
+      "asset": "res://assets/world/boiler-room.glb",
+      "position": [
+        200.205,
+        2.018,
+        483.065
+      ],
+      "yaw": -2.811,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.6,
+        "length": 8.6,
+        "top": 0.025,
+        "depth": 0.4850138945069432
+      }
+    },
+    {
+      "sector": "2_4",
+      "id": "abandoned-ironhaven-1-factory-hall",
+      "asset": "res://assets/world/factory-hall.glb",
+      "position": [
+        250.449,
+        2.011,
+        405.279
+      ],
+      "yaw": 1.835,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.3,
+        "length": 46.35,
+        "top": 0.025,
+        "depth": 0.9473554128630983
+      }
+    },
+    {
+      "sector": "2_4",
+      "id": "abandoned-ironhaven-4-abandoned-warehouse",
+      "asset": "res://assets/world/abandoned-warehouse.glb",
+      "position": [
+        286.882,
+        2.169,
+        456.17
+      ],
+      "yaw": 1.539,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.49,
+        "length": 30.2,
+        "top": 0.025,
+        "depth": 0.8371343383179187
+      }
+    },
+    {
+      "sector": "2_4",
+      "id": "abandoned-ironhaven-6-factory-hall",
+      "asset": "res://assets/world/factory-hall.glb",
+      "position": [
+        286.555,
+        1.31,
+        494.7
+      ],
+      "yaw": 1.561,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.3,
+        "length": 46.35,
+        "top": 0.025,
+        "depth": 1.5651238759706614
+      }
+    },
+    {
+      "sector": "2_5",
+      "id": "abandoned-ironhaven-5-scrap-shanty",
+      "asset": "res://assets/world/scrap-shanty.glb",
+      "position": [
+        220.689,
+        1.175,
+        512.628
+      ],
+      "yaw": 0.318,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 5.52,
+        "length": 6.786,
+        "top": 0.025,
+        "depth": 0.5675250046960763
+      }
+    },
+    {
+      "sector": "3_-5",
+      "id": "bldg_1243",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        319.492,
+        3.912,
+        -420.558
+      ],
+      "yaw": 0.816,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 3.0623057039067767
+      }
+    },
+    {
+      "sector": "3_-5",
+      "id": "bldg_1388",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        353.666,
+        14.067,
+        -461.063
+      ],
+      "yaw": -2.507,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 6.371861941596776
+      }
+    },
+    {
+      "sector": "3_-5",
+      "id": "town-timber-frame-house_1995",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        350.368,
+        7.987,
+        -445.741
+      ],
+      "yaw": -1.452,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 2.1015580956265465
+      }
+    },
+    {
+      "sector": "3_-5",
+      "id": "bldg_1389",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        397.046,
+        10.681,
+        -468.194
+      ],
+      "yaw": -2.56,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 3.5209084874121714
+      }
+    },
+    {
+      "sector": "3_-5",
+      "id": "bldg_1390",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        381.276,
+        3.788,
+        -426.761
+      ],
+      "yaw": 0.709,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.167426980704841
+      }
+    },
+    {
+      "sector": "3_-6",
+      "id": "bldg_1372",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        336.022,
+        23.445,
+        -532.524
+      ],
+      "yaw": 0.445,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 5.741029675854063
+      }
+    },
+    {
+      "sector": "3_-6",
+      "id": "town-korean-villa-block_1987",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        305.082,
+        19.362,
+        -519.651
+      ],
+      "yaw": -1.398,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.811355331286107
+      }
+    },
+    {
+      "sector": "3_-6",
+      "id": "town-timber-frame-house_1988",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        312.003,
+        15.541,
+        -501.046
+      ],
+      "yaw": -1.416,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 2.549693771659747
+      }
+    },
+    {
+      "sector": "3_-6",
+      "id": "district-crestview-east--1-0",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        370.572,
+        14.692,
+        -535.256
+      ],
+      "yaw": 1.809,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.7692522931684245
+      }
+    },
+    {
+      "sector": "3_-6",
+      "id": "district-crestview-east--1-1",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        381.648,
+        12.694,
+        -520.639
+      ],
+      "yaw": 1.81,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.9660659709497488
+      }
+    },
+    {
+      "sector": "3_-7",
+      "id": "bldg_1344",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        302.845,
+        23.999,
+        -692.573
+      ],
+      "yaw": -0.395,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 4.185373845296191
+      }
+    },
+    {
+      "sector": "3_-7",
+      "id": "bldg_1359",
+      "asset": "res://assets/world/school-building.glb",
+      "position": [
+        316.074,
+        26.131,
+        -604.502
+      ],
+      "yaw": -3.037,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 42.6,
+        "length": 24.34,
+        "top": 0.025,
+        "depth": 7.042484792900174
+      }
+    },
+    {
+      "sector": "3_-7",
+      "id": "bldg_1504",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        383.61,
+        18.742,
+        -660.325
+      ],
+      "yaw": -3.112,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.494170645166225
+      }
+    },
+    {
+      "sector": "3_-7",
+      "id": "bldg_1506",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        390.077,
+        20.938,
+        -623.801
+      ],
+      "yaw": 0.305,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 3.6742818346743906
+      }
+    },
+    {
+      "sector": "3_-7",
+      "id": "district-crestview-1-0",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        375.077,
+        16.157,
+        -674.682
+      ],
+      "yaw": -1.202,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.5328848000178477
+      }
+    },
+    {
+      "sector": "3_-7",
+      "id": "district-eastside-north-1-2",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        396.595,
+        12.06,
+        -680.174
+      ],
+      "yaw": 3.063,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.4842506343652664
+      }
+    },
+    {
+      "sector": "3_-8",
+      "id": "bldg_1342",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        326.264,
+        21.501,
+        -738.535
+      ],
+      "yaw": 2.626,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 3.5529771381748922
+      }
+    },
+    {
+      "sector": "3_-8",
+      "id": "bldg_1345",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        339.97,
+        23.905,
+        -703.52
+      ],
+      "yaw": -0.386,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 6.288609469301948
+      }
+    },
+    {
+      "sector": "3_-8",
+      "id": "bldg_1343",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        363.466,
+        22.38,
+        -750.945
+      ],
+      "yaw": 2.644,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 5.650617378439075
+      }
+    },
+    {
+      "sector": "3_-8",
+      "id": "bldg_1489",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        396.317,
+        17.454,
+        -725.486
+      ],
+      "yaw": -0.361,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.945934227062435
+      }
+    },
+    {
+      "sector": "3_-8",
+      "id": "district-eastside-north--1-0",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        381.205,
+        19.183,
+        -714.563
+      ],
+      "yaw": -0.347,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 2.1370303639539348
+      }
+    },
+    {
+      "sector": "3_-9",
+      "id": "bldg_1173",
+      "asset": "res://assets/world/public-housing-slab.glb",
+      "position": [
+        315.849,
+        26.351,
+        -815.527
+      ],
+      "yaw": 1.858,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 54.26,
+        "length": 12.45,
+        "top": 0.025,
+        "depth": 16.400368625256565
+      }
+    },
+    {
+      "sector": "3_-9",
+      "id": "bldg_1326",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        371.899,
+        8.21,
+        -814.652
+      ],
+      "yaw": -0.543,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 6.944542185824651
+      }
+    },
+    {
+      "sector": "3_0",
+      "id": "nightlife-lantern-lane",
+      "asset": "res://assets/izakaya-front.glb",
+      "position": [
+        392,
+        1.252,
+        36
+      ],
+      "yaw": -1.571,
+      "walk_in": true,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 5.1,
+        "length": 12.105,
+        "top": 0.025,
+        "depth": 0.5353644560458555
+      }
+    },
+    {
+      "sector": "4_-15",
+      "id": "north-site-cabins-42",
+      "asset": "res://assets/world/site-cabins.glb",
+      "position": [
+        443.502,
+        53.16,
+        -1442.657
+      ],
+      "yaw": -0.717,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.056,
+        "length": 3.905,
+        "top": 0.025,
+        "depth": 1.074534447470047
+      }
+    },
+    {
+      "sector": "4_-16",
+      "id": "north-workshop-building-43",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        471.912,
+        57.338,
+        -1501.205
+      ],
+      "yaw": 2.389,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 4.825443198225627
+      }
+    },
+    {
+      "sector": "4_-5",
+      "id": "bldg_1391",
+      "asset": "res://assets/world/apartment-block.glb",
+      "position": [
+        421.988,
+        1.257,
+        -432.591
+      ],
+      "yaw": 0.632,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.24,
+        "length": 17.3,
+        "top": 0.025,
+        "depth": 1.631154788879733
+      }
+    },
+    {
+      "sector": "4_-6",
+      "id": "district-crestview-east-1-1",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        421.857,
+        12.964,
+        -531.773
+      ],
+      "yaw": -1.277,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.6764520836012342
+      }
+    },
+    {
+      "sector": "4_-6",
+      "id": "district-crestview-east-1-2",
+      "asset": "res://assets/world/karaoke-building.glb",
+      "position": [
+        450.357,
+        12.647,
+        -520.689
+      ],
+      "yaw": -1.305,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.76,
+        "length": 14.62,
+        "top": 0.025,
+        "depth": 4.246147534296702
+      }
+    },
+    {
+      "sector": "4_-6",
+      "id": "district-eastside-terrace-1-3",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        463.26,
+        4.177,
+        -550.68
+      ],
+      "yaw": -2.675,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.340425204531869
+      }
+    },
+    {
+      "sector": "4_-6",
+      "id": "neighborhood-life-eastside-crest-house",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        479.58,
+        1.366,
+        -595.803
+      ],
+      "yaw": -1.303,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.2337748663706762
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "bldg_1505",
+      "asset": "res://assets/world/supermarket-shell.glb",
+      "position": [
+        416.985,
+        10.65,
+        -673.837
+      ],
+      "yaw": -1.535,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 30.54,
+        "length": 21.93,
+        "top": 0.025,
+        "depth": 3.880716870239149
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "regional-eastside-3--1",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        428.806,
+        9.645,
+        -620.671
+      ],
+      "yaw": 1.977,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.2561922291999137
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "neighborhood-life-eastside-bend-house",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        445.925,
+        10.466,
+        -679.358
+      ],
+      "yaw": -1.121,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.2616401117478087
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "regional-eastside-2-1",
+      "asset": "res://assets/harbour-office.glb",
+      "position": [
+        456.937,
+        9.451,
+        -658.117
+      ],
+      "yaw": -1.163,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 18.85,
+        "length": 12.3,
+        "top": 0.025,
+        "depth": 3.925145410301467
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "district-eastside-1-4",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        458.255,
+        8.56,
+        -641.651
+      ],
+      "yaw": -1.182,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 2.383270729604603
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "district-eastside-1-5",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        479.329,
+        2.13,
+        -630.897
+      ],
+      "yaw": -1.27,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 2.1568305221372808
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "neighborhood-life-eastside-bend-cottage",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        463.12,
+        6.878,
+        -629.642
+      ],
+      "yaw": -1.208,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.577208170497615
+      }
+    },
+    {
+      "sector": "4_-7",
+      "id": "regional-eastside-4-1",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        474.53,
+        3.922,
+        -612.99
+      ],
+      "yaw": -1.265,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.064823931527976
+      }
+    },
+    {
+      "sector": "4_-8",
+      "id": "bldg_1487",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        420.265,
+        5.814,
+        -777.673
+      ],
+      "yaw": 2.674,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 1.8125036782662933
+      }
+    },
+    {
+      "sector": "4_-8",
+      "id": "bldg_1488",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        457.291,
+        0.417,
+        -797.952
+      ],
+      "yaw": 2.661,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 0.7710907367413344
+      }
+    },
+    {
+      "sector": "4_-8",
+      "id": "bldg_1490",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        432.674,
+        6.015,
+        -744.451
+      ],
+      "yaw": -0.355,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.8792798525564378
+      }
+    },
+    {
+      "sector": "4_-8",
+      "id": "district-eastside-north--1-3",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        416.268,
+        9.722,
+        -721.815
+      ],
+      "yaw": -0.286,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.6094061864798337
+      }
+    },
+    {
+      "sector": "4_-8",
+      "id": "district-eastside-north--1-4",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        429.551,
+        6.981,
+        -730.233
+      ],
+      "yaw": -0.293,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.7897359959354104
+      }
+    },
+    {
+      "sector": "4_-9",
+      "id": "bldg_1324",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        404.832,
+        14.729,
+        -869.263
+      ],
+      "yaw": 2.558,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 8.805978010726037
+      }
+    },
+    {
+      "sector": "4_-9",
+      "id": "bldg_1327",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        408.654,
+        0.141,
+        -831.846
+      ],
+      "yaw": -0.505,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 0.46417153186632387
+      }
+    },
+    {
+      "sector": "4_0",
+      "id": "nightlife-lantern-neon",
+      "asset": "res://assets/mixed-tenant-block.glb",
+      "position": [
+        409.296,
+        0.512,
+        16.543
+      ],
+      "yaw": 3.142,
+      "walk_in": true,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.28,
+        "length": 11.62,
+        "top": 0.025,
+        "depth": 0.46064755741177754
+      }
+    },
+    {
+      "sector": "6_-13",
+      "id": "regional-reservoir-station",
+      "asset": "res://assets/world/site-cabins.glb",
+      "position": [
+        644.954,
+        48.361,
+        -1207.369
+      ],
+      "yaw": -2.756,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.056,
+        "length": 3.905,
+        "top": 0.025,
+        "depth": 0.8113366887199897
+      }
+    },
+    {
+      "sector": "6_-16",
+      "id": "north-site-cabins-44",
+      "asset": "res://assets/world/site-cabins.glb",
+      "position": [
+        612.163,
+        39.233,
+        -1579.9
+      ],
+      "yaw": 2.85,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.056,
+        "length": 3.905,
+        "top": 0.025,
+        "depth": 1.1322394200771075
+      }
+    },
+    {
+      "sector": "6_2",
+      "id": "town-timber-frame-house_2143",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        696.783,
+        0.674,
+        284.577
+      ],
+      "yaw": 2.575,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.056408486111579
+      }
+    },
+    {
+      "sector": "7_-1",
+      "id": "town-harbour-office_2110",
+      "asset": "res://assets/harbour-office.glb",
+      "position": [
+        763.45,
+        3.844,
+        -24
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 18.85,
+        "length": 12.3,
+        "top": 0.025,
+        "depth": 2.5181545723080445
+      }
+    },
+    {
+      "sector": "7_-1",
+      "id": "town-boathouse_2112",
+      "asset": "res://assets/boathouse.glb",
+      "position": [
+        765.316,
+        6.429,
+        -1
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 8.568,
+        "top": 0.025,
+        "depth": 0.9217138324024338
+      }
+    },
+    {
+      "sector": "7_0",
+      "id": "town-village-shop_2103",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        766.119,
+        3.324,
+        90.775
+      ],
+      "yaw": -3.074,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.4089635531779634
+      }
+    },
+    {
+      "sector": "7_0",
+      "id": "town-noodle-shop_2104",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        792.102,
+        4.391,
+        91.316
+      ],
+      "yaw": -3.082,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 0.7108568211823523
+      }
+    },
+    {
+      "sector": "7_0",
+      "id": "town-workshop-building_2114",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        762.3,
+        6.691,
+        22
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 2.837497752311527
+      }
+    },
+    {
+      "sector": "7_0",
+      "id": "town-workshop-building_2115",
+      "asset": "res://assets/world/workshop-building.glb",
+      "position": [
+        762.3,
+        5.673,
+        45
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.7,
+        "width": 16.72,
+        "length": 14.46,
+        "top": 1.42,
+        "depth": 3.8948095322943628
+      }
+    },
+    {
+      "sector": "7_0",
+      "id": "town-boathouse_2120",
+      "asset": "res://assets/boathouse.glb",
+      "position": [
+        765.316,
+        3.819,
+        66.62
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 8.568,
+        "top": 0.025,
+        "depth": 1.1072888211419685
+      }
+    },
+    {
+      "sector": "7_1",
+      "id": "town-timber-frame-house_2134",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        779.097,
+        2.111,
+        140.544
+      ],
+      "yaw": -0.484,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.4884448890253013
+      }
+    },
+    {
+      "sector": "7_1",
+      "id": "town-village-church_2235",
+      "asset": "res://assets/world/village-church.glb",
+      "position": [
+        767.479,
+        0.114,
+        172.11
+      ],
+      "yaw": -0.234,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.305,
+        "length": 12,
+        "top": 0.025,
+        "depth": 0.4342344733414175
+      }
+    },
+    {
+      "sector": "7_1",
+      "id": "town-boathouse_2128",
+      "asset": "res://assets/boathouse.glb",
+      "position": [
+        770.15,
+        6.101,
+        103.22
+      ],
+      "yaw": 1.552,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 8.568,
+        "top": 0.025,
+        "depth": 1.438127874651475
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "town-timber-frame-house_2147",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        758.776,
+        8.822,
+        240.944
+      ],
+      "yaw": 2.142,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 2.8043114884798612
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "district-lighthouse-village--1-1",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        739.249,
+        0.277,
+        219.949
+      ],
+      "yaw": -0.735,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 0.6115824019420559
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "district-lighthouse-village--1-2",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        758.294,
+        2.704,
+        214.665
+      ],
+      "yaw": -0.951,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 1.4201789761656265
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "town-village-house_2144",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        712.376,
+        2.796,
+        269.658
+      ],
+      "yaw": 2.535,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.3029621509451523
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "town-korean-villa-block_2146",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        733.303,
+        5.682,
+        253.432
+      ],
+      "yaw": 2.425,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 2.699345044376977
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "district-lighthouse-village--1-3",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        781.609,
+        5.386,
+        215.407
+      ],
+      "yaw": -1.352,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.1921007329315962
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "town-village-house_2148",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        775.883,
+        12.102,
+        243.535
+      ],
+      "yaw": 1.832,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 2.719960910470534
+      }
+    },
+    {
+      "sector": "7_2",
+      "id": "town-korean-villa-block_2150",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        796.681,
+        14.949,
+        252.546
+      ],
+      "yaw": 1.422,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 3.0433245015730828
+      }
+    },
+    {
+      "sector": "8_-1",
+      "id": "town-noodle-shop_2159",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        892.998,
+        1.039,
+        -31
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.0577844008944113
+      }
+    },
+    {
+      "sector": "8_-1",
+      "id": "town-roadside-diner_2161",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        893.475,
+        2.585,
+        -7
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 1.707958330248099
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-village-shop_2107",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        844.119,
+        6.794,
+        96.803
+      ],
+      "yaw": -3.088,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.4958289337546127
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-corner-shop-block_2106",
+      "asset": "res://assets/corner-shop-block.glb",
+      "position": [
+        818.429,
+        7.658,
+        96.661
+      ],
+      "yaw": -3.009,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 20.02,
+        "length": 20.4,
+        "top": 0.025,
+        "depth": 2.801566112773296
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-roadside-diner_2108",
+      "asset": "res://assets/roadside-diner.glb",
+      "position": [
+        870.072,
+        4.181,
+        99.006
+      ],
+      "yaw": -3.106,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0.97,
+        "width": 18.02,
+        "length": 11.86,
+        "top": 0.025,
+        "depth": 2.0089304267040946
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-noodle-shop_2162",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        892.998,
+        3.441,
+        17
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 0.8458361596152588
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-village-shop_2164",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        892.67,
+        3.056,
+        41
+      ],
+      "yaw": 1.571,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.5964967538175894
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-village-shop_2166",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        892.67,
+        1.488,
+        65.75
+      ],
+      "yaw": 1.559,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 1.5771037535353865
+      }
+    },
+    {
+      "sector": "8_0",
+      "id": "town-noodle-shop_2170",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        892.998,
+        0.881,
+        92.406
+      ],
+      "yaw": 1.517,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 0.9876210464909339
+      }
+    },
+    {
+      "sector": "8_1",
+      "id": "town-village-house_2136",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        803.271,
+        4.982,
+        147.789
+      ],
+      "yaw": -2.272,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 1.0574292343235385
+      }
+    },
+    {
+      "sector": "8_1",
+      "id": "town-korean-villa-block_2137",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        826.145,
+        7.621,
+        157.989
+      ],
+      "yaw": -2.384,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.0395781135554745
+      }
+    },
+    {
+      "sector": "8_1",
+      "id": "town-timber-frame-house_2138",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        844.779,
+        9.791,
+        165.718
+      ],
+      "yaw": -2.403,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 0.9986377322656608
+      }
+    },
+    {
+      "sector": "8_1",
+      "id": "town-village-shop_2236",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        839.285,
+        16.682,
+        196.089
+      ],
+      "yaw": 0.925,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 2.884130081947162
+      }
+    },
+    {
+      "sector": "8_2",
+      "id": "town-timber-frame-house_2151",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        823.62,
+        17.511,
+        272.879
+      ],
+      "yaw": 2.67,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 2.041668882142174
+      }
+    },
+    {
+      "sector": "8_2",
+      "id": "town-village-house_2152",
+      "asset": "res://assets/world/village-house.glb",
+      "position": [
+        839.02,
+        17.897,
+        291.294
+      ],
+      "yaw": 1.024,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 10.76,
+        "length": 11.61,
+        "top": 0.025,
+        "depth": 0.990453608105238
+      }
+    },
+    {
+      "sector": "8_3",
+      "id": "town-korean-villa-block_2154",
+      "asset": "res://assets/world/korean-villa-block.glb",
+      "position": [
+        861.1,
+        15.01,
+        315.609
+      ],
+      "yaw": 2.628,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 12.585,
+        "length": 11.9,
+        "top": 0.025,
+        "depth": 1.0456133615411596
+      }
+    },
+    {
+      "sector": "8_3",
+      "id": "town-timber-frame-house_2155",
+      "asset": "res://assets/world/timber-frame-house.glb",
+      "position": [
+        886.944,
+        11.823,
+        336.133
+      ],
+      "yaw": 2.868,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 13.097,
+        "length": 7.484,
+        "top": 0.025,
+        "depth": 1.4252423388018578
+      }
+    },
+    {
+      "sector": "9_1",
+      "id": "town-noodle-shop_2178",
+      "asset": "res://assets/noodle-shop.glb",
+      "position": [
+        922.447,
+        5.151,
+        153.337
+      ],
+      "yaw": 1.539,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 4.8,
+        "length": 13.205,
+        "top": 0.025,
+        "depth": 1.663854039090035
+      }
+    },
+    {
+      "sector": "9_1",
+      "id": "town-village-shop_2179",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        967.849,
+        10.59,
+        182.822
+      ],
+      "yaw": 3.423,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 4.3669102905275885
+      }
+    },
+    {
+      "sector": "9_2",
+      "id": "castle-keep_1754",
+      "asset": "res://assets/world/castle-keep.glb",
+      "position": [
+        926.94,
+        27.639,
+        262.295
+      ],
+      "yaw": -0.23,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 32.4,
+        "length": 24.4,
+        "top": 0.025,
+        "depth": 3.849606944597091
+      }
+    },
+    {
+      "sector": "9_2",
+      "id": "lighthouse_1753",
+      "asset": "res://assets/lighthouse.glb",
+      "position": [
+        980.837,
+        26.668,
+        244.236
+      ],
+      "yaw": -0.216,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 25.031,
+        "length": 17.114,
+        "top": 0.025,
+        "depth": 8.783980196936007
+      }
+    },
+    {
+      "sector": "9_3",
+      "id": "district-lighthouse-village--1-8",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        906.953,
+        22.084,
+        300.836
+      ],
+      "yaw": -1.18,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.123653700346966
+      }
+    },
+    {
+      "sector": "9_3",
+      "id": "regional-atoll-lodge",
+      "asset": "res://assets/world/red-cottage.glb",
+      "position": [
+        935.331,
+        8.737,
+        361.954
+      ],
+      "yaw": 3.788,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 9.65,
+        "length": 8.815,
+        "top": 0.025,
+        "depth": 2.2621426917774934
+      }
+    },
+    {
+      "sector": "9_3",
+      "id": "regional-atoll-cafe",
+      "asset": "res://assets/village-shop.glb",
+      "position": [
+        904.786,
+        7.106,
+        374.206
+      ],
+      "yaw": 1.145,
+      "walk_in": false,
+      "foundation": {
+        "x": 0,
+        "z": 0,
+        "width": 14.02,
+        "length": 10.02,
+        "top": 0.025,
+        "depth": 5.077617466611222
+      }
+    }
+  ]
+}

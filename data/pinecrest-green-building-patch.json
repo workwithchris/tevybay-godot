@@ -1,0 +1,63 @@
+{
+  "-1_-12": {
+    "north-red-cottage-24": [
+      "north-red-cottage-24",
+      "res://assets/world/village-house.glb",
+      -6.6,
+      51.4749,
+      -1192.1,
+      -2.64,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.0,
+        "z": 1.0349998474121298,
+        "width": 10.70583395004272,
+        "length": 11.551950607299842,
+        "top": 0.004,
+        "depth": 2.1813
+      }
+    ],
+    "north-workshop-building-23": [
+      "north-workshop-building-23",
+      "res://assets/world/timber-frame-house.glb",
+      -29.0,
+      60.6572,
+      -1162.0,
+      0.1,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.7000160217284996,
+        "z": 0.25,
+        "width": 12.338031883239713,
+        "length": 7.296109342575069,
+        "top": 0.004,
+        "depth": 4.4386
+      }
+    ]
+  },
+  "0_-13": {
+    "north-red-cottage-20": [
+      "north-red-cottage-20",
+      "res://assets/tool-shed.glb",
+      18.4,
+      58.6057,
+      -1211.0,
+      0.57,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.0,
+        "z": 0.105000019073485,
+        "width": 3.5421999430656426,
+        "length": 3.3930181694030757,
+        "top": 0.004,
+        "depth": 1.2282
+      }
+    ]
+  }
+}

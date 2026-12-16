@@ -1,0 +1,35 @@
+{
+  "kept": [
+    [
+      "abandoned-ironhaven-0-abandoned-warehouse",
+      "1_4",
+      0.515
+    ],
+    [
+      "abandoned-ironhaven-2-boiler-room",
+      "2_4",
+      0.3218
+    ],
+    [
+      "abandoned-ironhaven-1-factory-hall",
+      "2_4",
+      0.7459
+    ],
+    [
+      "abandoned-ironhaven-4-abandoned-warehouse",
+      "2_4",
+      0.643
+    ],
+    [
+      "abandoned-ironhaven-6-factory-hall",
+      "2_4",
+      1.2923
+    ],
+    [
+      "abandoned-ironhaven-5-scrap-shanty",
+      "2_5",
+      0.4702
+    ]
+  ],
+  "deferred": []
+}

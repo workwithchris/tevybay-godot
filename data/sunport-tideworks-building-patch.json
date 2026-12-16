@@ -1,0 +1,94 @@
+{
+  "-1_-1": {
+    "bldg_710": [
+      "bldg_710",
+      "res://assets/world/warehouse.glb",
+      -87,
+      0,
+      -51,
+      1.5707963267948966,
+      "box",
+      false,
+      "buildings",
+      null
+    ],
+    "town-village-shop_1834": [
+      "town-village-shop_1834",
+      "res://assets/world/village-house.glb",
+      -65.0,
+      0,
+      -23.7,
+      0,
+      "box",
+      false,
+      "buildings",
+      null
+    ],
+    "city-infill-sunport-village-front": [
+      "city-infill-sunport-village-front",
+      "res://assets/newsstand-kiosk.glb",
+      -21.2,
+      0,
+      -33.0,
+      0,
+      "box",
+      false,
+      "buildings",
+      null
+    ]
+  },
+  "0_-1": {
+    "bldg_856": [
+      "bldg_856",
+      "res://assets/world/workshop-building.glb",
+      10,
+      0,
+      -50,
+      3.141592653589793,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": -1.9539925233402755e-14,
+        "z": 0.6999998092651394,
+        "width": 16.573597549438446,
+        "length": 14.279281642913825,
+        "top": 1.455,
+        "depth": 1.5350000000000001,
+        "batch": true
+      }
+    ],
+    "town-village-shop_1843": [
+      "town-village-shop_1843",
+      "res://assets/boathouse.glb",
+      12.5,
+      0,
+      -26.5,
+      0,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": -4.884981308350689e-15,
+        "z": -0.4568576812744105,
+        "width": 4.694387595176695,
+        "length": 8.37531325149536,
+        "top": 0.915,
+        "depth": 0.995,
+        "batch": true
+      }
+    ],
+    "town-village-shop_2226": [
+      "town-village-shop_2226",
+      "res://assets/tool-shed.glb",
+      -0.2,
+      0,
+      -79.0,
+      3.141592653589793,
+      "box",
+      false,
+      "buildings",
+      null
+    ]
+  }
+}

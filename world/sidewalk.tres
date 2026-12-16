@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/paving-slabs.png" id="1_cweqq"]
+[ext_resource type="Texture2D" path="res://assets/paving-slabs-normal.png" id="2_5myh4"]
+[ext_resource type="Texture2D" path="res://assets/paving-slabs-orm.png" id="3_3ij4j"]
+
+[resource]
+albedo_color = Color(0.85882354, 0.84313726, 0.80784315, 1)
+albedo_texture = ExtResource("1_cweqq")
+roughness_texture = ExtResource("3_3ij4j")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.43
+normal_texture = ExtResource("2_5myh4")
+uv1_scale = Vector3(0.5, 0.5, 1)

@@ -1,0 +1,264 @@
+{
+  "-1_-13": {
+    "district-pinecrest--1-11": [
+      "district-pinecrest--1-11",
+      "res://assets/world/timber-frame-house.glb",
+      -4.079,
+      56.582,
+      -1237.456,
+      0.563,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.7000160217284996,
+        "z": 0.25,
+        "width": 12.338031883239713,
+        "length": 7.296109342575069,
+        "top": 0.004,
+        "depth": 1.4511
+      }
+    ]
+  },
+  "-2_-12": {
+    "district-mill-lane-1-4": [
+      "district-mill-lane-1-4",
+      "res://assets/world/timber-frame-house.glb",
+      -175.679,
+      59.7662,
+      -1141.609,
+      -1.065,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.7000160217284996,
+        "z": 0.25,
+        "width": 12.338031883239713,
+        "length": 7.296109342575069,
+        "top": 0.004,
+        "depth": 2.1049
+      }
+    ]
+  },
+  "-2_-13": {
+    "district-mill-lane-1-0": [
+      "district-mill-lane-1-0",
+      "res://assets/world/timber-frame-house.glb",
+      -198.399,
+      48.3152,
+      -1203.809,
+      -1.285,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.7000160217284996,
+        "z": 0.25,
+        "width": 12.338031883239713,
+        "length": 7.296109342575069,
+        "top": 0.004,
+        "depth": 2.188
+      }
+    ]
+  },
+  "-2_-3": {
+    "bldg_497": [
+      "bldg_497",
+      "res://assets/world/timber-frame-house.glb",
+      -167.571,
+      0,
+      -230.1,
+      -0.409,
+      "box",
+      false,
+      "buildings",
+      null
+    ]
+  },
+  "-6_2": {
+    "town-korean-villa-block_2053": [
+      "town-korean-villa-block_2053",
+      "res://assets/world/red-cottage.glb",
+      -576.96,
+      8.9362,
+      247.324,
+      -0.256,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": -5.329070518200751e-15,
+        "z": 0.7925000190734903,
+        "width": 9.60174962043762,
+        "length": 8.770713925361635,
+        "top": 0.004,
+        "depth": 0.8803
+      }
+    ]
+  },
+  "-7_2": {
+    "district-palm-lanes--1-4": [
+      "district-palm-lanes--1-4",
+      "res://assets/world/timber-frame-house.glb",
+      -629.612,
+      13.8684,
+      239.755,
+      1.927,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.7000160217284996,
+        "z": 0.25,
+        "width": 12.338031883239713,
+        "length": 7.296109342575069,
+        "top": 0.004,
+        "depth": 4.0027
+      }
+    ]
+  },
+  "0_-1": {
+    "bldg_856": [
+      "bldg_856",
+      "res://assets/world/workshop-building.glb",
+      10,
+      0,
+      -50,
+      3.142,
+      "box",
+      false,
+      "buildings",
+      null
+    ],
+    "town-village-shop_1846": [
+      "town-village-shop_1846",
+      "res://assets/corner-shop-block.glb",
+      39,
+      0,
+      -22.53,
+      0,
+      "box",
+      false,
+      "buildings",
+      null
+    ]
+  },
+  "0_-12": {
+    "north-village-house-21": [
+      "north-village-house-21",
+      "res://assets/world/red-cottage.glb",
+      51.892,
+      61.6196,
+      -1178.308,
+      0.462,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": -5.329070518200751e-15,
+        "z": 0.7925000190734903,
+        "width": 9.60174962043762,
+        "length": 8.770713925361635,
+        "top": 0.004,
+        "depth": 2.1015
+      }
+    ]
+  },
+  "0_-3": {
+    "bldg_826": [
+      "bldg_826",
+      "res://assets/mixed-tenant-block.glb",
+      32.749,
+      0,
+      -230.1,
+      -0.454,
+      "box",
+      false,
+      "buildings",
+      null
+    ]
+  },
+  "2_-6": {
+    "town-village-house_1985": [
+      "town-village-house_1985",
+      "res://assets/world/village-house.glb",
+      296.801,
+      25.8447,
+      -537.789,
+      -1.379,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.0,
+        "z": 1.0349998474121298,
+        "width": 10.70583395004272,
+        "length": 11.551950607299842,
+        "top": 0.004,
+        "depth": 4.644
+      }
+    ]
+  },
+  "3_-6": {
+    "town-korean-villa-block_1987": [
+      "town-korean-villa-block_1987",
+      "res://assets/world/red-cottage.glb",
+      305.082,
+      21.2919,
+      -519.651,
+      -1.398,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": -5.329070518200751e-15,
+        "z": 0.7925000190734903,
+        "width": 9.60174962043762,
+        "length": 8.770713925361635,
+        "top": 0.004,
+        "depth": 3.8773
+      }
+    ],
+    "town-timber-frame-house_1988": [
+      "town-timber-frame-house_1988",
+      "res://assets/world/timber-frame-house.glb",
+      312.003,
+      17.6102,
+      -501.046,
+      -1.416,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": 0.7000160217284996,
+        "z": 0.25,
+        "width": 12.338031883239713,
+        "length": 7.296109342575069,
+        "top": 0.004,
+        "depth": 4.2825
+      }
+    ]
+  },
+  "3_-7": {
+    "bldg_1504": [
+      "bldg_1504",
+      "res://assets/world/red-cottage.glb",
+      383.61,
+      19.9097,
+      -660.325,
+      -3.112,
+      "box",
+      false,
+      "buildings",
+      {
+        "x": -5.329070518200751e-15,
+        "z": 0.7925000190734903,
+        "width": 9.60174962043762,
+        "length": 8.770713925361635,
+        "top": 0.004,
+        "depth": 3.0223
+      }
+    ]
+  }
+}

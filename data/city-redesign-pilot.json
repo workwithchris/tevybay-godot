@@ -1,0 +1,31 @@
+{
+  "bldg_826": {
+    "model": "res://assets/mixed-tenant-block.glb",
+    "reason": "Civic: keep the other karaoke landmark and replace its visible twin with a narrower mixed-use block."
+  },
+  "bldg_856": {
+    "model": "res://assets/world/workshop-building.glb",
+    "reason": "Sunport: a low working building preserves the industrial character without blocking the quay approach skyline."
+  },
+  "town-korean-villa-block_1987": {
+    "model": "res://assets/world/red-cottage.glb",
+    "foundation": true,
+    "reason": "Crestview: a low roof and masonry footing on the uphill garage terrace."
+  },
+  "town-timber-frame-house_1988": {
+    "foundation": true,
+    "reason": "Crestview: keep the timber house and close the unsupported downhill edge."
+  },
+  "town-village-house_1985": {
+    "foundation": true,
+    "reason": "Crestview: retain the taller yellow house and seat it on its own grade."
+  },
+  "bldg_497": {
+    "model": "res://assets/world/timber-frame-house.glb",
+    "reason": "Hillside Residential: break up a pair of identical adjacent red cottages."
+  },
+  "town-village-shop_1846": {
+    "model": "res://assets/corner-shop-block.glb",
+    "reason": "Sunport: replace the duplicate storefront opposite the crossing with a corner block without changing the Food Row market or delivery bay."
+  }
+}

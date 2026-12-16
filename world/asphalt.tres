@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/asphalt.png" id="1_42suv"]
+[ext_resource type="Texture2D" path="res://assets/asphalt-normal.png" id="2_s1mbw"]
+[ext_resource type="Texture2D" path="res://assets/asphalt-orm.png" id="3_8aobm"]
+
+[resource]
+albedo_color = Color(0.75686276, 0.78039217, 0.7921569, 1)
+albedo_texture = ExtResource("1_42suv")
+roughness_texture = ExtResource("3_8aobm")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.31
+normal_texture = ExtResource("2_s1mbw")
+uv1_scale = Vector3(0.25, 0.25, 1)
