@@ -35,6 +35,7 @@ var sea_view:MeshInstance3D
 var coastal_graphics:=false
 var dock_wood:Material
 var sunport_tidewalk:Node3D
+var marina_forecourt:Node3D
 var sounds:Node
 var stamina:=1.0
 var surge:=false
@@ -190,6 +191,7 @@ func _ready() -> void:
 		traffic=script.new()
 		add_child(traffic)
 		traffic.configure(Vector2(map.origin[0],map.origin[1]),Callable(self,"road_height"))
+		if marina_forecourt:traffic.pedestrian_crossing=marina_forecourt.CROSSING
 	if streamed and ResourceLoader.exists("res://ambient_people.gd") and not ("--smoke" in OS.get_cmdline_user_args()):
 		var script:Script=load("res://ambient_people.gd")
 		if script and script.can_instantiate():
@@ -255,7 +257,7 @@ func check_standalone()->void:
 		var outlook:=Vector2(47.5,20.15)
 		await visit_region(["Sunport Tidewalk QA",outlook.x,outlook.y])
 		for i in 10:await get_tree().physics_frame
-		ready=sunport_tidewalk!=null and sunport_tidewalk.strips==9 and atlas.local_walks.size()==3 and player.is_on_floor() and Vector2(player.position.x,player.position.z).distance_to(outlook)<.4
+		ready=sunport_tidewalk!=null and sunport_tidewalk.decks==2 and atlas.local_walks.size()==6 and player.is_on_floor() and Vector2(player.position.x,player.position.z).distance_to(outlook)<.4
 		if ready:print("MAC TIDEWALK PASS: public deck, dry arrival and waterfront atlas routes verified")
 	if ready and "--qa-settings-panel" in OS.get_cmdline_user_args():
 		Input.action_press("settings")
@@ -600,6 +602,10 @@ func harbour() -> void:
 		sunport_tidewalk.name="SunportTidewalk"
 		add_child(sunport_tidewalk)
 		sunport_tidewalk.setup(dock_wood)
+		marina_forecourt=preload("res://sunport_marina_forecourt.gd").new()
+		marina_forecourt.name="EastMarinaForecourt"
+		add_child(marina_forecourt)
+		marina_forecourt.setup(self)
 
 func build_dock(d:Dictionary) -> void:
 	if not dock_wood:
@@ -802,7 +808,7 @@ func _physics_process(dt:float) -> void:
 		refresh_iron_handover(focus.position)
 		refresh_carried_relay()
 		if traffic:
-			traffic.tick(dt,focus.position,focus)
+			traffic.tick(dt,focus.position,focus,focus==player and on_dry_foot())
 		if people:
 			people.minute_of_day=1320 if weather.night else 750
 			people.tick(dt,focus.position,focus,traffic)
@@ -1453,6 +1459,9 @@ func hud() -> void:
 	atlas.archipelago_playable=streamed
 	if sunport_tidewalk:
 		atlas.local_walks.append(PackedVector2Array(sunport_tidewalk.ROUTE))
+		atlas.local_walks.append(PackedVector2Array(marina_forecourt.WALK))
+		atlas.local_walks.append(PackedVector2Array(sunport_tidewalk.MARINA_ROUTE))
+		atlas.local_walks.append(PackedVector2Array([Vector2(99,16.9),sunport_tidewalk.MARINA_COURT]))
 		var close_walk:Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://data/sunport-tideworks.json"))
 		var passage:=PackedVector2Array()
 		for point in close_walk.walk:passage.append(Vector2(point[0],point[1]))
@@ -1460,6 +1469,7 @@ func hud() -> void:
 		atlas.local_walks.append(PackedVector2Array([Vector2(24.25,-9.95),Vector2(.3,-8.9),Vector2(.3,9.1),Vector2(15.5,10.4)]))
 	if streamed:
 		atlas.arrivals=world_data.pois.duplicate()
+		if marina_forecourt:atlas.arrivals.append(["East Marina · Harbour Court",marina_forecourt.ARRIVAL.x,marina_forecourt.ARRIVAL.y])
 		atlas.arrivals.append_array([
 			["Basantapur Heritage Island",770,-469],
 			["Basantapur · Hanuman Dhoka",864,-482.5],

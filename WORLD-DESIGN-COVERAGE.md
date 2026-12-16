@@ -4,7 +4,7 @@ The objective is a distinct native map, not a faithful re-creation of the browse
 
 | Area | Native design direction | Existing verified slice | Still needed |
 |---|---|---|---|
-| Sunport | A working harbour beside a public promenade; freight space separate from public foot traffic | Tideworks passage now links by the marked crossing to the public Tidewalk and lookout | Extend the waterfront route into the east marina; transform remaining repetitive commercial rows |
+| Sunport | A working harbour beside a public promenade; freight space separate from public foot traffic | Tideworks passage links by marked crossing to Tidewalk, the lookout and East Marina’s open stone quay, marked crossing and landside workshop forecourt | Break up the remaining repetitive commercial rows; extend the route east toward Cargo Docks |
 | Downtown/Civic | Short blocks, entry courts and a readable skyline from transit approaches | Existing playable city and small streetfront fixes | Design connected urban blocks; leave Central Park untouched |
 | Crestview/Eastside | Terraced houses and shops with stairs, gardens and views following ridge contours | Three surveyed frontages | Extend to linked residential streets and useful public routes; change repeated rooflines deliberately |
 | Pinecrest/North Coast | Mountain village given shape by a village square, road workshop and landscape | Ridge Green, garage approach, races and North Coast Run | Join the squares and businesses; improve surrounding streets and hill routes |

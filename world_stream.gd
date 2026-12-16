@@ -16,6 +16,7 @@ var staged:Dictionary={}
 var retirement:Array[Vector2i]=[]
 var cell:=Vector2i(999,999)
 var queue:Array[Vector2i]=[]
+var shore_mats:Dictionary={}
 
 func configure(manifest:Dictionary) -> void:
 	var opts:=OS.get_cmdline_user_args()
@@ -23,6 +24,18 @@ func configure(manifest:Dictionary) -> void:
 	if not ("--city-original" in opts) and FileAccess.file_exists("res://data/city-redesign-baked.json"):
 		var read:Variant=JSON.parse_string(FileAccess.get_file_as_string("res://data/city-redesign-baked.json"))
 		if read is Dictionary:city_edits=read
+	if not ("--city-original" in opts) and not ("--classic-graphics" in opts) and RenderingServer.get_current_rendering_method()=="mobile":
+		for kind in ["plaza","grass","sand"]:
+			var path:="res://world/%s.tres" % kind
+			var base:=load(path) as StandardMaterial3D
+			var coast:=ShaderMaterial.new()
+			coast.shader=preload("res://sunport_shore.gdshader")
+			coast.set_shader_parameter("original_albedo",base.albedo_texture)
+			coast.set_shader_parameter("original_normal",base.normal_texture)
+			coast.set_shader_parameter("original_tint",base.albedo_color)
+			coast.set_shader_parameter("texture_scale",base.uv1_scale.x)
+			coast.set_shader_parameter("normal_strength",base.normal_scale if base.normal_enabled else 0.0)
+			shore_mats[path]=coast
 	for name in manifest["keys"]:
 		var parts:=str(name).split("_")
 		var candidate:="res://world/city_sectors/"+String(name)+".scn"
@@ -52,6 +65,14 @@ func mount(key:Vector2i,resource:PackedScene,immediate:=false)->void:
 	if not resource:return
 	var start:=Time.get_ticks_usec()
 	var scene:=resource.instantiate()
+	# Override only the coastal terrain surfaces; the original collision and road paint stay intact.
+	if ((key.y==0 and key.x>=-1 and key.x<=1) or (key.y==-1 and key.x in [0,1])) and not shore_mats.is_empty():
+		var ground:=scene.get_node_or_null("Terrain") as MeshInstance3D
+		if ground:
+			for i in ground.mesh.get_surface_count():
+				var source:=ground.mesh.surface_get_material(i)
+				if source and shore_mats.has(source.resource_path):
+					ground.set_surface_override_material(i,shore_mats[source.resource_path])
 	if not immediate:
 		var deferred:Array[Node]=[]
 		for child in scene.get_children():

@@ -15,12 +15,14 @@ var initialized:=false
 var last_light_restored:=false
 var resident_ids:Array[int]=[]
 
-func initialize()->void:
+func initialize(extra:Array=[])->void:
 	var rows:Variant=JSON.parse_string(FileAccess.get_file_as_string("res://data/street-lamps.json"))
 	if not rows is Array:return
+	rows.append_array(extra)
 	for i in rows.size():
 		var record:Array=rows[i]
-		var position:=Vector3(record[0],record[1],record[2])+EMITTER.rotated(Vector3.UP,float(record[3]))
+		var height_scale:=float(record[4]) if record.size()>4 else 1.0
+		var position:=Vector3(record[0],record[1],record[2])+EMITTER.rotated(Vector3.UP,float(record[3]))*height_scale
 		var cell:=cell_at(position)
 		if not cells.has(cell):cells[cell]=[]
 		cells[cell].append([i,position])

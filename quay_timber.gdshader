@@ -9,15 +9,22 @@ void vertex(){
 }
 
 void fragment(){
-	float band=(abs(local_normal.y)>.5 ? local_pos.z : local_pos.y)*4.6;
-	float plank=floor(band);
-	float variance=fract(sin((plank+37.0)*47.38)*43758.53);
-	float seam=1.0-smoothstep(.015,.035+fwidth(band)*.55,abs(fract(band)-.5));
-	float grain=sin(band*43.0+sin(local_pos.x*3.3+variance*9.0)*.6)*.014;
-	grain+=sin(band*11.4+variance*6.2+local_pos.x*.47)*.018;
-	grain*=1.0-smoothstep(.05,.24,fwidth(band));
-	vec3 wood=mix(vec3(.225,.164,.108),vec3(.355,.291,.217),variance);
-	ALBEDO=(wood+grain)*(1.0-seam*.42)*mix(1.0,.73,wet);
+	bool top=abs(local_normal.y)>.5;
+	float board=(top ? local_pos.z : local_pos.y)*4.1;
+	float row=floor(board);
+	float lengthwise=local_pos.x+(top ? 0.0 : local_pos.z);
+	// Stagger board ends, with narrower shade variation and mip-like seam fade.
+	float run=(lengthwise+(mod(row,4.0)*.79))*.31;
+	float variation=fract(sin((row*17.0+floor(run)*13.0+37.0)*47.38)*43758.53);
+	float gap=min(fract(board),1.0-fract(board));
+	float butt=min(fract(run),1.0-fract(run));
+	float seam=1.0-smoothstep(.008,.039+fwidth(board)*.44,gap);
+	float end_seam=(1.0-smoothstep(.004,.011+fwidth(run)*.36,butt))*.72;
+	float fade=1.0-smoothstep(.075,.5,fwidth(board));
+	float grain=(sin(board*39.0+sin(lengthwise*2.7)*.32)*.009+sin(board*13.4+lengthwise*.75)*.006)*fade;
+	vec3 wood=mix(vec3(.245,.193,.145),vec3(.302,.251,.198),mix(.5,variation,fade));
+	if(!top){wood*=.71;}
+	ALBEDO=(wood+grain)*(1.0-max(seam,end_seam)*.29*fade)*mix(1.0,.72,wet);
 	ROUGHNESS=mix(.88,.48,wet);
 	SPECULAR=.42;
 }

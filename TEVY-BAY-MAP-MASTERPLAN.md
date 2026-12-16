@@ -1,0 +1,33 @@
+# Tevy Bay map redesign
+
+Use the illustrated regional map as the map design. It establishes the coastline, settlement locations, relative density, main road, ferry route and landscape. Build those relationships in Godot using the existing Tevy assets. Set exact distances and grades in the blockout so the routes work with the player, sedan, boats and ferry.
+
+![Selected Tevy Bay regional map](preview/Tevy-Bay-Region.png)
+
+## Lay out the places shown in the reference
+
+| Place | What to build | Existing assets to use |
+|---|---|---|
+| **Civic** | Build the compact town immediately uphill from Sunport. Use the illustrated square as the main arrival, with a few connected blocks around it. Increase density nearest the square and leave smaller buildings on the uphill and coastal edges. Keep views down toward the harbour between the buildings. | Town hall, mixed-tenant block, corner shop, apartment block, bus shelter and paving slabs. |
+| **Sunport** | Follow the reference’s curve of quays and piers. Put Food Row and the ferry court on the town side of the docks. Continue the public walk past the marina and give the ferry a short vehicle approach from the harbour street. Link back uphill to Civic by a second local street and an on-foot climb. | Harbour office, boathouse, street-food stalls, bollards, benches, timber decking and car ferry. |
+| **Crestview and South Bay** | Keep Crestview small and dispersed along the high road on the west bluff. Use a few short terrace lanes and stairs down toward Civic. At the south end of town, let the buildings thin out into the coastal approach to South Bay. Put parking by the access road and keep the beach edge walkable. | Villas, cottages, timber-frame houses, stone walls, guardrails, lifeguard tower and beach props. |
+| **Basantapur** | Put the temples and courts on the illustrated terrace above the marsh. Bring the road to the outer court, then lead visitors in on foot. Use stone retaining walls, planted edges and a stepped approach to get the layered hillside seen from the harbour. | Existing temple and palace models, pavilion, cobblestone, precinct figs, bamboo and tree ferns. |
+| **Pinecrest and North Ridge** | Set Pinecrest at the upper valley near the upstream crossing. Put Ridge Green and the garage around a small village lane. Follow the slope with a separate climb toward North Ridge and a descent back toward the coast. Leave the ridge open enough to read as the high backdrop. | Village shop, cottages, workshop, Scots pines, granite boulders and guardrails. |
+| **Saltwick and the airfield** | Keep the east bank open and rural in the upper half. Give the runway a separate turnoff. Put Saltwick down by the estuary, with an older settlement road and a short walk from the landing to Last Light. Use flat field parcels and straight drainage edges around the marsh as shown. | Hangar, control tower, hay barn, abandoned warehouse, ruined apartments and boardwalk sections. |
+| **Ironhaven** | Concentrate industry on the east headland. Set the cranes and loading yards by the deep-water quay and give the truck loop an inland entrance. Put the small-boat landing on the sheltered edge with a walk to Freight Recovery. | Tower crane, warehouses, factory hall, containers, forklift and pallets. |
+| **Palm and Lighthouse** | Keep Palm low, sandy and crescent-shaped. Land the car ferry on the sheltered side and put the village road behind the houses, with short paths to the beach. Keep Lighthouse a rocky offshore stop with a sheltered boat landing and a footpath up to the tower. | Car ferry, cottages, village shop, beach props, lighthouse, boathouse, granite and coastal ground materials. |
+
+## Roads and water routes
+
+- **Regional road.** Follow the inland arc in the reference. It climbs from the west settlements, crosses the river upstream of the tidal marsh and runs down the east bank toward Ironhaven. Add short branches to Pinecrest, the airfield and Saltwick where the grades allow.
+- **Built-up streets.** Give Civic and Sunport a useful set of connected local streets within the footprint shown. The main street goes from the square to the waterfront. A second route returns through the lower houses and market, with short links across the blocks. On foot, use steps between levels and a continuous quay walk. Crestview’s lanes follow the terrain and meet the town road at buildable grades.
+- **Working roads.** Give the ferry a queue and turnaround inside its approach. Give Ironhaven a short truck loop behind the cranes and warehouses. Keep those movements clear of the public quay and the crossing from Civic to the ferry court.
+- **Water.** Run Sunport’s car ferry through sheltered water to Palm. Preserve the deeper approach at the eastern inlet and the quieter side of Lighthouse for the player’s small boat. Shape the tidal marsh with branching channels and shallows behind the upstream road crossing.
+
+## Godot build order
+
+1. **Block out the whole silhouette.** Shape the mainland, Palm, Lighthouse, basin, marsh and ridge. Place the main road, upstream crossing, ferry route and landmarks in the positions shown. Check the view from the harbour, Pinecrest and the water before building individual streets.
+2. **Build Civic → Sunport → Palm first.** Make the square, two connections to the waterfront, ferry apron, crossing and village landing playable together. Walk the original Food Row delivery and drive a full ferry round trip before adding final scenery. Use this trip to determine how big the town blocks, shore and ferry approach need to be.
+3. **Build the road around the basin.** Connect Crestview, Basantapur and Pinecrest, then cross the upstream river and add the airfield, Saltwick and Ironhaven approaches. Add the South Bay and Lighthouse paths alongside the nearby waterfront work. Check village turns, bluff grades, dry boat exits and the truck loop in the actual game.
+4. **Move activities and finish surfaces.** Replot North Coast Run, Pinecrest Descent and Garage, Last Light, Ironhaven Freight Recovery and Basantapur’s boat arrival. Keep activity IDs and map saves from the old geography to safe equivalent arrivals. Reuse the current sand, asphalt, paving, timber, rock, foliage and lighting, with native geometry for shaped terrain, foundations, stairs, roads and piers.
+5. **Verify the connected map.** Update the atlas, GPS, traffic routes and collision from the same street and shore layout. Test the approaches by foot, sedan and boat, including the ferry in both directions, with traffic enabled. Check the main routes in daylight and rainy night on the target machine.

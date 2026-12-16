@@ -29,6 +29,7 @@ class Driver extends RefCounted:
 var enabled := true
 var drivers: Array[Driver] = []
 var signals := PackedVector2Array()
+var pedestrian_crossing:=Vector2.INF
 var active: Array[Driver] = []
 var reusable := {}
 var assets := {}
@@ -222,6 +223,12 @@ func signal_limit(d: Driver) -> float:
 		limit = minf(limit,sqrt(9.0*gap))
 	return limit
 
+func crossing_limit(d:Driver,walker:Vector2)->float:
+	if not pedestrian_crossing.is_finite() or absf(d.fwd.x)<.87:return INF
+	var offset:=walker-pedestrian_crossing
+	if absf(offset.x)>2.9 or absf(offset.y)>9.9:return INF
+	return leader_limit(d,Vector2(pedestrian_crossing.x,d.current.y),2.45,1.10) if absf(d.current.y-pedestrian_crossing.y)<8.0 else INF
+
 func leader_limit(d: Driver, point: Vector2, half_length: float, obstacle_width: float) -> float:
 	var offset := point-d.current
 	var front := offset.dot(d.fwd)
@@ -238,7 +245,7 @@ func pose(d: Driver,y:float,dt:float) -> void:
 	d.last_y = y
 	d.settled = true
 
-func drive_agent(d: Driver, dt: float, blocker: Node3D) -> void:
+func drive_agent(d: Driver, dt: float, blocker: Node3D, on_foot:=false) -> void:
 	var y := dry_height(d.current)
 	if not is_finite(y):
 		release(d)
@@ -252,7 +259,9 @@ func drive_agent(d: Driver, dt: float, blocker: Node3D) -> void:
 			limit = minf(limit,leader_limit(d,other.current,other.dims.z*.5,other.dims.x*.52))
 	if is_instance_valid(blocker) and absf(blocker.global_position.y-y)<2.2:
 		# Directional braking for a vehicle or pedestrian in the travel lane.
-		limit = minf(limit,leader_limit(d,Vector2(blocker.global_position.x,blocker.global_position.z),2.45,1.10))
+		var at:=Vector2(blocker.global_position.x,blocker.global_position.z)
+		limit = minf(limit,leader_limit(d,at,2.45,1.10))
+		if on_foot:limit=minf(limit,crossing_limit(d,at))
 	if d.dwell_left > 0.0:
 		d.dwell_left = maxf(0.0,d.dwell_left-dt)
 		limit = 0.0
@@ -278,7 +287,7 @@ func drive_agent(d: Driver, dt: float, blocker: Node3D) -> void:
 		d.speed = 0.0
 	pose(d,y,dt)
 
-func tick(dt:float,focus:Vector3,blocker:Node3D=null) -> void:
+func tick(dt:float,focus:Vector3,blocker:Node3D=null,on_foot:=false) -> void:
 	if not enabled or max_active <= 0:
 		for d in active.duplicate():
 			release(d)
@@ -289,4 +298,4 @@ func tick(dt:float,focus:Vector3,blocker:Node3D=null) -> void:
 		since_refresh = 0.0
 		refresh(Vector2(focus.x,focus.z),blocker)
 	for d in active.duplicate():
-		drive_agent(d,dt,blocker)
+		drive_agent(d,dt,blocker,on_foot)

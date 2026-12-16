@@ -105,7 +105,11 @@ func setup(context:Node3D, sea:MeshInstance3D)->void:
 		prepare_facades()
 		street_lights=preload("res://street_lighting.gd").new()
 		world.add_child(street_lights)
-		street_lights.initialize()
+		var lamps:Array=[]
+		if world.sunport_tidewalk:
+			for p:Vector2 in world.sunport_tidewalk.MARINA_LAMPS:
+				lamps.append([p.x,world.sunport_tidewalk.DECK_Y,p.y,0.0,world.sunport_tidewalk.MARINA_LAMP_SCALE])
+		street_lights.initialize(lamps)
 		var rain_quad:QuadMesh=weather.rain.mesh
 		rain_quad.size=Vector2(.011,.23)
 		rain_quad.material.albedo_color=Color(.76,.87,1.,.28)
@@ -141,6 +145,9 @@ func step(dt:float)->void:
 	clock+=dt
 	if clock<.1:return
 	clock=0
+	if world.stream:
+		for material in world.stream.shore_mats.values():material.set_shader_parameter("wet",wet)
+	if world.sunport_tidewalk:world.sunport_tidewalk.quay_stone.set_shader_parameter("wet",wet)
 	if world.dock_wood is ShaderMaterial:world.dock_wood.set_shader_parameter("wet",wet)
 	for i in mats.size():
 		mats[i].roughness=lerpf(baseline_rough[i],.48 if i==0 else .60,wet*.89)

@@ -19,12 +19,12 @@ func run()->void:
 	while game.warming:await process_frame
 	await game.visit_region(["Tideworks Passage",24.25,-9.95])
 	for i in 10:await physics_frame
-	if not check(game.sunport_tidewalk!=null and game.sunport_tidewalk.strips==9,"all joined decks present"):return
+	if not check(game.sunport_tidewalk!=null and game.sunport_tidewalk.decks==2,"all joined decks present"):return
 	game.job=2
 	game.destination=-1
 	if DisplayServer.get_name()!="headless":process_frame.connect(sample)
 	active=true
-	if not check(game.atlas.local_walks.size()==3,"atlas contains passage, crossing and shoreline walks"):return
+	if not check(game.atlas.local_walks.size()==6,"atlas contains passage, crossing and shoreline walks"):return
 	var inbound:Array[Vector2]=[Vector2(17,-8.5),Vector2(.3,-8.9),Vector2(.3,9.1),Vector2(15.5,9.2)]
 	if not check(await game.smoke_walk(inbound),"Tideworks to the original marked crossing and western entrance"):return
 	var deck:Array[Vector2]=[Vector2(15.5,13.85),Vector2(30,15.75),Vector2(46,18.5),Vector2(47.5,18.8),Vector2(47.5,21.45)]

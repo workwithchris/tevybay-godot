@@ -8,7 +8,9 @@ const MODEL := "res://marine_assets/car-ferry.glb"
 const TERMINAL_RANGE := 5.8
 const RAMP_SECONDS := 1.65
 const HINGES := [-44.15,35.17]
-const APRON_HEIGHT := .165
+## Set before configure() to sail a different geography than the shipped route.
+var route_override: Dictionary = {}
+var apron_height := .165
 const CAR_NEAR := 13.0
 const CAR_BOARD_SPEED := 1.15
 const SEAT := Vector3(2.4, .075, -11.0)
@@ -52,11 +54,12 @@ func configure(origin:Vector2, shore_height:Callable, prepare_arrival:Callable=C
 	_origin = origin
 	_shore_height = shore_height
 	_prepare_arrival = prepare_arrival
-	var value:Variant = JSON.parse_string(FileAccess.get_file_as_string(ROUTE))
+	var value:Variant = route_override if not route_override.is_empty() else JSON.parse_string(FileAccess.get_file_as_string(ROUTE))
 	if not value is Dictionary or not value.has("samples") or not value.has("ports"):
 		return false
 	_data = value
 	distance_metres = float(_data.metres)
+	apron_height = float(_data.get("apron",.165))
 	var model := load(MODEL) as PackedScene
 	if model==null or not _shore_height.is_valid():
 		return false
@@ -68,6 +71,18 @@ func configure(origin:Vector2, shore_height:Callable, prepare_arrival:Callable=C
 	scene.position.y = -float(_data.rawDeck)
 	ship.add_child(scene)
 	_moving_deck=_top_surface(ship,5.65,79.32,Vector3(0,0,-4.49))
+	if not route_override.is_empty():
+		# The estuary version needs a visible deck over the open model interior.
+		var deck_surface:=MeshInstance3D.new()
+		var deck_plane:=PlaneMesh.new()
+		deck_plane.size=Vector2(11.30,79.32)
+		var deck_material:=StandardMaterial3D.new()
+		deck_material.albedo_color=Color("#616962")
+		deck_material.roughness=.9
+		deck_plane.material=deck_material
+		deck_surface.mesh=deck_plane
+		deck_surface.position=_moving_deck.position+Vector3.UP*.008
+		ship.add_child(deck_surface)
 	_add_box(ship, Vector3(14,2.40,80),Vector3(0,-2.30,0))
 	for node_name in ["stern_ramp","bow_ramp"]:
 		var hinge := scene.find_child(node_name,true,false) as Node3D
@@ -372,12 +387,12 @@ func _ensure_apron(i:int)->void:
 	var apron:=Node3D.new()
 	apron.name="CarFerryApron%d" % i
 	add_child(apron)
-	_surface(apron,_point(ground_point,ground_y-.035),_point(_offset(i,-4),APRON_HEIGHT),3.9,Color("#767776"),false)
-	_surface(apron,_point(_offset(i,-4),APRON_HEIGHT),_point(_offset(i,13.92),APRON_HEIGHT),4.0,Color("#6f7370"),false)
+	_surface(apron,_point(ground_point,ground_y-.035),_point(_offset(i,-4),apron_height),3.9,Color("#767776"),false)
+	_surface(apron,_point(_offset(i,-4),apron_height),_point(_offset(i,13.92),apron_height),4.0,Color("#6f7370"),false)
 	var axis:=(_offset(i,1.0)-_offset(i,0.0)).normalized()
 	var side:=Vector2(axis.y,-axis.x)
 	var lengths:=[-9.0,-4.0,13.92]
-	var heights:=[ground_y-.035,APRON_HEIGHT,APRON_HEIGHT]
+	var heights:=[ground_y-.035,apron_height,apron_height]
 	var verts:=PackedVector3Array()
 	for n in range(2):
 		var a:=_offset(i,lengths[n])
@@ -401,14 +416,14 @@ func _install_ramp()->void:
 	var hinge:float=HINGES[port]
 	var apron_z:=hinge+sign_dir*5.18
 	var start:=ship.to_global(Vector3(0,0,hinge))
-	var end:=ship.to_global(Vector3(0,APRON_HEIGHT-ship.global_position.y,apron_z))
+	var end:=ship.to_global(Vector3(0,apron_height-ship.global_position.y,apron_z))
 	_car_ramp=_surface(self,start,end,4.24,Color("#565b58"),false)
 	var vertices:=PackedVector3Array()
 	var sections:=[
-		Vector3(HINGES[0] if port else apron_z,0.0 if port else APRON_HEIGHT-ship.global_position.y,5.65 if port else 4.24),
+		Vector3(HINGES[0] if port else apron_z,0.0 if port else apron_height-ship.global_position.y,5.65 if port else 4.24),
 		Vector3(hinge if not port else 33.0,0.0,4.24 if not port else 5.65),
 		Vector3(-42.0 if not port else hinge,0.0,5.65 if not port else 4.24),
-		Vector3(HINGES[1] if not port else apron_z,0.0 if not port else APRON_HEIGHT-ship.global_position.y,5.65 if not port else 4.24),
+		Vector3(HINGES[1] if not port else apron_z,0.0 if not port else apron_height-ship.global_position.y,5.65 if not port else 4.24),
 	]
 	for i in range(3):
 		var e:Vector3=sections[i]

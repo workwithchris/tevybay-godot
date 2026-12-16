@@ -116,3 +116,26 @@ Approved 2026-12-16 (Nepal time). Native Godot only. Do not change the original 
 - Local signed Tidewalk app launches without the editor; independent package QA visited the actual new deck on foot and verified all three connected atlas walks. New region design status/remaining work recorded in WORLD-DESIGN-COVERAGE.md.
 
 - Loaded the new boardwalk alongside the real ferry ramp and drove the same sedan from shore to deck, across the 505 m voyage and back onto land in both directions. This specifically verifies clearance after moving the lookout west of the terminal.
+
+
+## East Marina shoreline link (Mac mini)
+- Continued the MacBook Pro's Tidewalk from the clean Mac mini checkout. New waterfront leg is about 51 m, with a sheltered lookout court, two benches, and two original Tevy street fixtures supplied by the existing five-slot light pool. Two continuous boards-and-fascia meshes leave the land approach and original pier intact. Shared section edges and continuous collision replace overlapping patches, with no join sidewalls. The revised weathered timber material uses staggered end joints, restrained color variation, darker fascia and distance-faded seams; the same lightweight shader still darkens when wet. The local atlas connects the entire passage, Tidewalk, marina, and the court.
+- The East Marina live test checks the through-walk both ways, the court, and the original ramp and pontoon on ordinary input. The first job and terrain-backed car ferry tests verify existing delivery and both 505 m ferry crossings with their approach lanes.
+- Still open: the repetitive rows opposite the marina, the east waterfront toward Cargo Docks, and the other district-scale redesigns. Original web game and saves are unchanged.
+
+## Sunport materials cleanup
+- The original boardwalk surfaces overlapped at corners and lookout bays. Two continuous decks now share board edges with continuous collision, calmer wood tones, staggered end joints, and dark edge boards.
+- Along the native Sunport waterfront, sand, soil, and cobble sections converge into one softly blended shore material. Low contrast grit and a damp waterline take the place of the high-contrast texture patches. Asphalt, sidewalk, collision, the original map paint, and other districts are unchanged in this pass.
+- Screenshot comparison was captured from walking height on the Mac mini. The visible East Marina walk/night test, original Tidewalk walk, delivery and two-way vehicle ferry passed. No frame-rate claim was made from the capture.
+
+
+## East Marina harbour forecourt
+- Replaced the isolated-waterfront layout with a public pier-to-town route. The open landside court frames the view from the water between a low Tevy boatshed and a set-back repair workshop, with benches, two olive trees, and a narrow marked crossing on the pedestrian axis. Original crane yard, dock ramp and ferry access remain separate.
+- A shared restrained sand / aggregate palette now carries visually from shoreline to forecourt. Only the affected Sunport terrain receives the blend; the road, sidewalk edges, collision and other district materials are preserved.
+- The normal on-foot route from the boatshed to the original East Marina pier passed both directions. Both approach directions passed stop-and-release assertions for a player at the crossing. The original quay delivery and same-sedan 505 m ferry round trip passed with the new district enabled.
+- These changes are local to the active Mac mini Godot checkout. The next Sunport stretch is the link east to Cargo Docks and legible working/public access farther along the shore.
+
+
+## East Marina quay architecture pass
+- Replaced the eastern timber strip, white bus shelter and highway railings with an open aggregate/slate quay, low Tevy stone parapets, water-facing seats, a shoreline revetment and planted landward pockets. Lower lamps stay in the existing budget. Timber remains on the separate older boardwalk and the actual landing pier, not the public stone court.
+- Checked the same in-game camera as the side-on feedback photo. East Marina and the harbour-court crossing remain physically walkable; the unchanged working access and same-car ferry return still pass.

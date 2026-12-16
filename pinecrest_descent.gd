@@ -9,6 +9,8 @@ const DATA := "res://data/pinecrest-descent.json"
 const GHOST_INTERVAL := 0.1
 
 var save_path := "user://pinecrest_descent.cfg"
+## The masterplan scene points this at its own route; the main game keeps DATA.
+var data_path := DATA
 var active := false
 var elapsed := 0.0
 var step := 0
@@ -29,7 +31,7 @@ var _vehicle := ""
 var _ghost: Node3D
 
 func configure(origin: Vector2, height: Callable, unlocked: Callable) -> bool:
-	var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(DATA))
+	var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(data_path))
 	if not data is Dictionary or data.get("gates", []).size() != 7:
 		return false
 	_data = data
