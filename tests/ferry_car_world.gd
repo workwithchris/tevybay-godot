@@ -70,6 +70,8 @@ func _run()->void:
 	ferry=Ferry.new()
 	host.add_child(ferry)
 	if not ferry.configure(ORIGIN,_height,_ready): return fail("ferry config or GLB")
+	if "--wave-regression" in OS.get_cmdline_user_args():
+		ferry.wave_height=func(pos:Vector3)->float:return sin(pos.x*.29+pos.z*.42)*.15
 	var seen:Dictionary={}
 	for i in 2: _load_near(ferry.terminal(i),seen)
 	var shape:=CollisionShape3D.new()

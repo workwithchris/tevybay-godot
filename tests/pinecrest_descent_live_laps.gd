@@ -69,7 +69,9 @@ func go_gate(car:CharacterBody3D,goal:Vector3,step:int)->bool:
 	if path.size()<2:path=PackedVector2Array([start,end])
 	var i:=mini(1,path.size()-1)
 	for j in range(1400):
-		if not game.descent.active or game.descent.step!=step:return true
+		if not game.descent.active or game.descent.step!=step:
+			for action in ["ahead","left","right","brake"]:Input.action_release(action)
+			return true
 		var now:=Vector2(car.position.x,car.position.z)
 		while i<path.size()-1 and now.distance_to(path[i])<5.4:i+=1
 		var aim:=path[i] if i<path.size()-1 or now.distance_to(path[i])>6.0 else end
@@ -81,6 +83,7 @@ func go_gate(car:CharacterBody3D,goal:Vector3,step:int)->bool:
 		else:Input.action_press("ahead",clampf(velocity/19.0,.14,.8))
 		if absf(angle)>.017: Input.action_press("left" if angle>0 else "right",clampf(absf(angle)*2.6,.08,1.0))
 		await physics_frame
+	for action in ["ahead","left","right","brake"]:Input.action_release(action)
 	print("PINECREST FAIL GATE ",step," position ",car.position," end ",end," elapsed ",game.descent.elapsed)
 	await stop()
 	return false

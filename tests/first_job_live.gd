@@ -41,10 +41,11 @@ func run()->void:
 	if "--no-test-traffic" in OS.get_cmdline_user_args():game.traffic.enabled=false
 	while game.warming:await process_frame
 	for j in 14:await physics_frame
-	if not check(game.job==0 and game.starter_panel.visible and game.starter_heading.text.contains("1 / 2"),"fresh profile guidance missing"):return
+	if not check(game.job==0 and game.destination==-1 and not game.starter_panel.visible and not game.active_marker.visible,"fresh profile must start in quiet free roam"):return
 	await pulse("job")
 	if not check(game.job==0,"remote pickup was accepted"):return
 	if not check(await walk([Vector2(16,-8.0),Vector2(3,-8.2),Vector2(-18,-8.2),Vector2(-18,-11)]),"could not walk from the opening spawn to Food Row"):return
+	if not check(game.starter_panel.visible and game.starter_heading.text=="OPTIONAL DELIVERY","local Food Row invitation missing"):return
 	await pulse("job")
 	if not check(game.job==1 and game.destination==1 and game.starter_heading.text.contains("2 / 2"),"pickup did not advance or select Working Quay"):return
 	if DisplayServer.get_name()!="headless":
@@ -63,7 +64,7 @@ func run()->void:
 	root.add_child(game)
 	while game.warming:await process_frame
 	if not check(game.job==2 and not game.starter_panel.visible,"completion did not survive a fresh world or onboarding resurfaced"):return
-	print("FIRST JOB LIVE PASS: opening spawn, walked both legs, normal J pickup/handover, persisted completion")
+	print("FIRST JOB LIVE PASS: quiet free roam, walked both legs, normal J pickup/handover, persisted completion")
 	game.queue_free()
 	await process_frame
 	DirAccess.remove_absolute(path)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bok1qune8tu2c"
+
+[deps]
+
+files=["res://TEVY-VEHICLE-INVENTORY.planned.translation", "res://TEVY-VEHICLE-INVENTORY.slug.translation", "res://TEVY-VEHICLE-INVENTORY.name.translation", "res://TEVY-VEHICLE-INVENTORY.source.translation", "res://TEVY-VEHICLE-INVENTORY.exact.translation", "res://TEVY-VEHICLE-INVENTORY.version.translation", "res://TEVY-VEHICLE-INVENTORY.license.translation", "res://TEVY-VEHICLE-INVENTORY.width.translation", "res://TEVY-VEHICLE-INVENTORY.height.translation", "res://TEVY-VEHICLE-INVENTORY.length.translation", "res://TEVY-VEHICLE-INVENTORY.lod0.translation", "res://TEVY-VEHICLE-INVENTORY.lod1.translation", "res://TEVY-VEHICLE-INVENTORY.lod2.translation", "res://TEVY-VEHICLE-INVENTORY.source.translation"]
+
+source_file="res://TEVY-VEHICLE-INVENTORY.csv"
+dest_files=["res://TEVY-VEHICLE-INVENTORY.planned.translation", "res://TEVY-VEHICLE-INVENTORY.slug.translation", "res://TEVY-VEHICLE-INVENTORY.name.translation", "res://TEVY-VEHICLE-INVENTORY.source.translation", "res://TEVY-VEHICLE-INVENTORY.exact.translation", "res://TEVY-VEHICLE-INVENTORY.version.translation", "res://TEVY-VEHICLE-INVENTORY.license.translation", "res://TEVY-VEHICLE-INVENTORY.width.translation", "res://TEVY-VEHICLE-INVENTORY.height.translation", "res://TEVY-VEHICLE-INVENTORY.length.translation", "res://TEVY-VEHICLE-INVENTORY.lod0.translation", "res://TEVY-VEHICLE-INVENTORY.lod1.translation", "res://TEVY-VEHICLE-INVENTORY.lod2.translation", "res://TEVY-VEHICLE-INVENTORY.source.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

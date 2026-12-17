@@ -1,8 +1,8 @@
 extends Control
 
-const PAPER := Color("#112434")
-const TEAL := Color("#66e0d4")
-const GOLD := Color("#f7b969")
+const PAPER := Color("#141b1e")
+const TEAL := Color("#cbd2c4")
+const GOLD := Color("#f2c477")
 var data: Dictionary
 var minimap:Texture2D
 var where:=Vector2.ZERO
@@ -114,5 +114,4 @@ func draw_region(panel:Rect2) -> void:
 		draw_arc(chosen,8,0,TAU,24,GOLD,2,true)
 		draw_string(font,Vector2(650,412),"↑ / ↓ Select     Enter Travel     G Set route",HORIZONTAL_ALIGNMENT_LEFT,-1,16,Color.WHITE)
 	draw_string(font,Vector2(650,305),title,HORIZONTAL_ALIGNMENT_LEFT,-1,23,GOLD)
-	draw_string(font,Vector2(650,342),"All six landmasses have streamed terrain." if archipelago_playable else "The outlined district is playable.",HORIZONTAL_ALIGNMENT_LEFT,-1,17,Color.WHITE)
-	draw_string(font,Vector2(650,369),"Sunport has the first verified activity." if archipelago_playable else "Other islands are survey data only.",HORIZONTAL_ALIGNMENT_LEFT,-1,17,Color("#a2bac6"))
+	draw_string(font,Vector2(650,342),"Choose a destination to travel or set a waypoint." if archipelago_playable else "The outlined district is playable.",HORIZONTAL_ALIGNMENT_LEFT,-1,17,Color.WHITE)

@@ -22,6 +22,14 @@ class Walker extends RefCounted:
 
 @export_range(0, 16) var max_active := 10
 var enabled := true
+var far_crowd:Node3D
+
+func set_crowd_preview(on:bool)->void:
+	if on and far_crowd==null:
+		far_crowd=preload("res://graphics_crowd.gd").new()
+		add_child(far_crowd)
+		far_crowd.bind(self)
+	if far_crowd:far_crowd.configure(on)
 var minute_of_day := 12.5*60.0
 var walkers: Array[Walker] = []
 var active: Array[Walker] = []
@@ -214,14 +222,18 @@ func walk(p:Walker,dt:float,blocker:Node3D,traffic_layer:Node3D,signal_clock:flo
 				p.facing=lerp_angle(p.facing,facing,minf(dt*8.0,1.0))
 				p.crossing_committed=true
 				moving=true
-	p.view.position=Vector3(p.current.x,y+.01,p.current.y)
-	p.view.rotation.y=p.facing
-	p.grounded=true
-	choose_animation(p,moving)
+	if p.view!=null:
+		p.view.position=Vector3(p.current.x,y+.01,p.current.y)
+		p.view.rotation.y=p.facing
+		p.grounded=true
+		choose_animation(p,moving)
 
 func tick(dt:float,focus:Vector3,blocker:Node3D=null,traffic_layer:Node3D=null) -> void:
 	if not enabled or max_active<=0:
 		for p in active.duplicate():release(p)
+		if far_crowd:
+			for crowd:MultiMeshInstance3D in far_crowd.loaded.values():crowd.hide()
+			far_crowd.visible_walkers.clear()
 		return
 	clock+=dt
 	until_refresh-=dt
@@ -234,3 +246,4 @@ func tick(dt:float,focus:Vector3,blocker:Node3D=null,traffic_layer:Node3D=null) 
 		if road_clock is float:signal_clock=road_clock
 	for p in active.duplicate():
 		walk(p,dt,blocker,traffic_layer,signal_clock)
+	if far_crowd and far_crowd.enabled:far_crowd.step(dt,focus,blocker,traffic_layer,signal_clock)

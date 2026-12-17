@@ -2,7 +2,7 @@ config_version=5
 
 [application]
 config/name="Tevy Bay — Downhill"
-run/main_scene="res://sunport.tscn"
+run/main_scene="res://ui/title.tscn"
 config/description="Native Godot port of Downhill; Sunport Working Quay pilot."
 
 [display]

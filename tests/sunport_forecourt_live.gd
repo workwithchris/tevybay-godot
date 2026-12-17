@@ -26,6 +26,14 @@ func run()->void:
 			push_error("Marina crossing yield did not stop and release lane "+str(lane))
 			quit(2)
 			return
+		var idle:float=game.traffic.crossing_limit(d,Vector2(95.6,-9),Vector2.ZERO)
+		var parallel:float=game.traffic.crossing_limit(d,Vector2(95.6,-9),Vector2(2,0))
+		var approach:float=game.traffic.crossing_limit(d,Vector2(95.6,-9),Vector2(0,2))
+		var occupied:float=game.traffic.crossing_limit(d,Vector2(95.6,-.5),Vector2.ZERO)
+		if is_finite(idle) or is_finite(parallel) or approach>.01 or occupied>.01:
+			push_error("Marina crossing failed intent/occupied check "+str(lane))
+			quit(2)
+			return
 	var arrival:Array[Vector2]=[Vector2(91,-19.4),Vector2(83,-19.4),Vector2(91,-19.4),Vector2(95.6,-17),Vector2(95.6,-9.4),Vector2(95.6,7.2),Vector2(95.6,11),Vector2(96,16.9),Vector2(99,16.9),Vector2(103,16.9),Vector2(111,13),Vector2(115.4,8.2),Vector2(120,7)]
 	if not await game.smoke_walk(arrival) or not game.on_dry_foot():
 		quit(2)

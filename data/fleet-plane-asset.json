@@ -1,0 +1,11 @@
+{
+  "id": "palm-light-aircraft",
+  "tevy_slug": "light-aircraft",
+  "license": "CC0-1.0",
+  "version": 1,
+  "lod": 1,
+  "bytes": 485636,
+  "triangles": 15942,
+  "source": "https://tevy.dev/models/light-aircraft/v1/lod1.glb",
+  "source_sha256": "874e8685fe3c39efdb7f6e0658f4287d94f244fc67512d622dffa1d1d17c34b5"
+}

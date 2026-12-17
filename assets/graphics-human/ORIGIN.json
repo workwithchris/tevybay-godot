@@ -1,0 +1,9 @@
+{
+  "origin": "https://tevy.dev/models/casual-walker",
+  "version": "v1",
+  "license": "CC0-1.0",
+  "lod": 0,
+  "source_sha256": "60f7fec2c35fc46b848d99da4c67f43213eea6d8464aa05ac683ffacf2a576d7",
+  "converted_sha256": "ae2ff04ef267c5122916e1c9b03983c8a048ed9e8ffd1ec1771ec00605542911",
+  "shipping_use": "QA only; original astronaut remains default"
+}

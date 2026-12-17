@@ -1,0 +1,61 @@
+{
+  "source": "https://tevy.dev",
+  "vehicles": {
+    "city-bicycle": {
+      "name": "City Bicycle",
+      "source": "https://tevy.dev/models/city-bicycle/v1/lod1.glb",
+      "license": "CC0-1.0",
+      "version": 1,
+      "lod": 1,
+      "sha256": "c3c1a9afbfb5f65d801a18ed9e6948bae265b76ca88d3d22f565431156a000e7",
+      "dimensions": [
+        0.625,
+        1.148,
+        1.871
+      ],
+      "triangles": 12894
+    },
+    "mountain-bicycle": {
+      "name": "Mountain Bicycle",
+      "source": "https://tevy.dev/models/mountain-bicycle/v1/lod1.glb",
+      "license": "CC0-1.0",
+      "version": 1,
+      "lod": 1,
+      "sha256": "5c2ea4cfffc7bde8cd63cad311c36b91e01e89a5b1a5de9e5db505b7ab060c47",
+      "dimensions": [
+        0.796,
+        1.078,
+        1.982
+      ],
+      "triangles": 22052
+    },
+    "motor-scooter": {
+      "name": "Motor Scooter",
+      "source": "https://tevy.dev/models/motor-scooter/v1/lod1.glb",
+      "license": "CC0-1.0",
+      "version": 1,
+      "lod": 1,
+      "sha256": "411c8e0fa824983a9cbf89c4d416665f2c782382c3d2a49fdce51d0d9233e82d",
+      "dimensions": [
+        0.712,
+        1.299,
+        1.849
+      ],
+      "triangles": 12072
+    },
+    "dirt-bike": {
+      "name": "Dirt Bike",
+      "source": "https://tevy.dev/models/dirt-bike/v1/lod1.glb",
+      "license": "CC0-1.0",
+      "version": 1,
+      "lod": 1,
+      "sha256": "b9069dd55e3c57572232a2ed7e360bcb2a5cddd41ec18228f5e36a2c73cd71aa",
+      "dimensions": [
+        0.848,
+        1.243,
+        2.156
+      ],
+      "triangles": 15888
+    }
+  }
+}

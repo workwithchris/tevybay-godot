@@ -40,3 +40,32 @@ func update(dt:float,from:Vector2,to:Vector2)->bool:
 	for i in range(1,path.size()):
 		distance+=path[i].distance_to(path[i-1])
 	return true
+
+## The route for drawing on the atlas/minimap: the graph's sharp junction
+## corners rounded into arcs (radius 8 m, at most 45% of either leg). The
+## navigation path itself is unchanged; drivers and tests still use `path`.
+func display_path(radius:=8.0)->PackedVector2Array:
+	if path.size()<3:return path
+	var out:=PackedVector2Array([path[0]])
+	for i in range(1,path.size()-1):
+		var a:=path[i-1]
+		var b:=path[i]
+		var c:=path[i+1]
+		var din:=(b-a).normalized()
+		var dout:=(c-b).normalized()
+		var turn:=absf(din.angle_to(dout))
+		if turn<deg_to_rad(3.0) or turn>deg_to_rad(175.0):
+			out.append(b)
+			continue
+		var half:=tan(turn*.5)
+		var t:=minf(radius*half,minf(a.distance_to(b),b.distance_to(c))*.45)
+		var r:=t/half
+		var side:=signf(din.cross(dout))
+		var start:=b-din*t
+		var center:=start+Vector2(-din.y,din.x)*side*r
+		var from:=(start-center).angle()
+		var steps:=maxi(2,ceili(turn/deg_to_rad(12.0)))
+		for k in steps+1:
+			out.append(center+Vector2.from_angle(from+side*turn*float(k)/float(steps))*r)
+	out.append(path[-1])
+	return out

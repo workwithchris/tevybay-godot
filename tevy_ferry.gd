@@ -10,6 +10,7 @@ const RAMP_SECONDS := 1.65
 const HINGES := [-44.15,35.17]
 ## Set before configure() to sail a different geography than the shipped route.
 var route_override: Dictionary = {}
+var wave_height:Callable
 var apron_height := .165
 const CAR_NEAR := 13.0
 const CAR_BOARD_SPEED := 1.15
@@ -282,8 +283,10 @@ func _update_pose(ramp:float) -> void:
 	var b:Array=_data.samples[idx+1]
 	var y:float=_data.deck
 	var sea_swell:=smoothstep(0.0,.06,trip_progress)*(1-smoothstep(.94,1.0,trip_progress))
-	y += sea_swell*(sin(_elapsed*1.29)*.105+cos(_elapsed*.79)*.048)
-	ship.global_position=Vector3(lerpf(a[0],b[0],u)-_origin.x,y,lerpf(a[1],b[1],u)-_origin.y)
+	var pose:=Vector3(lerpf(a[0],b[0],u)-_origin.x,y,lerpf(a[1],b[1],u)-_origin.y)
+	var heave:=float(wave_height.call(pose)) if wave_height.is_valid() else sin(_elapsed*1.29)*.105+cos(_elapsed*.79)*.048
+	pose.y+=sea_swell*heave
+	ship.global_position=pose
 	ship.rotation.y=lerp_angle(a[2],b[2],u)
 	var swing:=smoothstep(0.0,1.0,ramp)*float(_data.rampAngle)
 	for i in _ramps.size():
@@ -344,14 +347,33 @@ func _on_deck(actor:CharacterBody3D)->bool:
 	var p:=ship.to_local(actor.global_position)
 	return absf(p.x)<5.66 and p.z>HINGES[0]-4.5 and p.z<HINGES[1]+4.5 and absf(p.y)<1.0
 
+func _vehicle_half_extents(actor:Node3D)->Vector2:
+	# Prefer the host's surveyed model footprint so every road vehicle class
+	# keeps its own width and length instead of inheriting the sedan's box.
+	for key in ["vehicle_dims","dims","size"]:
+		if actor.has_meta(key):
+			var raw:Variant=actor.get_meta(key)
+			if raw is Vector3 and raw.x>.1 and raw.z>.1:
+				return Vector2(raw.x*.5,raw.z*.5)
+	var size:=Vector3.ZERO
+	for child in actor.find_children("*","CollisionShape3D",true,false):
+		var shape:Variant=(child as CollisionShape3D).shape
+		if shape is BoxShape3D:
+			var box_size:Vector3=(shape as BoxShape3D).size
+			size=Vector3(maxf(size.x,box_size.x),maxf(size.y,box_size.y),maxf(size.z,box_size.z))
+	if size.x>.1 and size.z>.1:
+		return Vector2(size.x*.5,size.z*.5)
+	return Vector2(.94,2.23)
+
 func _fits_deck(actor:CharacterBody3D)->bool:
 	var p:=ship.to_local(actor.global_position)
 	var relative:=actor.global_basis.z.dot(ship.global_basis.z)
 	var across:=actor.global_basis.z.dot(ship.global_basis.x)
-	# Same footprint as the host sedan, plus a little guard around the ramp.
-	var half_x:=absf(relative)*.94+absf(across)*2.23
-	var half_z:=absf(relative)*2.23+absf(across)*.94
-	return absf(p.y)<.44 and absf(p.x)+half_x<4.9 and p.z-half_z>=-40.0 and p.z+half_z<=31.0
+	var half_extents:=_vehicle_half_extents(actor)
+	var half_x:=absf(relative)*half_extents.x+absf(across)*half_extents.y
+	var half_z:=absf(relative)*half_extents.y+absf(across)*half_extents.x
+	# Leave a small guard around the ramp and side rails for every footprint.
+	return absf(p.y)<.50 and absf(p.x)+half_x<4.88 and p.z-half_z>=-40.0 and p.z+half_z<=31.0
 
 func _release_car()->void:
 	if is_instance_valid(_car):

@@ -27,6 +27,54 @@ var _swim_visual_rotation := Vector3.ZERO
 var _saved_layer := 1
 var _saved_mask := 1
 var _clock := 0.0
+var wave_height:Callable
+var climb_age:=-1.0
+var ladder_water:=Vector3.INF
+var ladder_deck:=Vector3.INF
+var climb_start:=Vector3.ZERO
+
+func set_quay_ladder(dry:Vector3,water:Vector3)->void:
+	ladder_deck=dry
+	ladder_water=water
+
+func can_climb_quay(actor:CharacterBody3D)->bool:
+	return swimming and not aboard and climb_age<0.0 and ladder_water.is_finite() and actor.global_position.distance_to(ladder_water)<1.38
+
+func try_climb_quay(actor:CharacterBody3D)->bool:
+	if climb_age>=0.0:return true
+	if not can_climb_quay(actor):return false
+	var occupied:=PhysicsShapeQueryParameters3D.new()
+	occupied.shape=(actor.get_child(0) as CollisionShape3D).shape
+	occupied.transform=Transform3D(Basis.IDENTITY,ladder_deck+Vector3.UP*.93)
+	occupied.exclude=[actor.get_rid()]
+	occupied.collision_mask=actor.collision_mask
+	if not actor.get_world_3d().direct_space_state.intersect_shape(occupied,1).is_empty():return false
+	climb_start=actor.global_position
+	climb_age=0.0
+	actor.velocity=Vector3.ZERO
+	_restore_swim_visual()
+	return true
+
+func step_quay_ladder(actor:CharacterBody3D,dt:float)->bool:
+	if climb_age<0.0:return false
+	climb_age+=dt
+	var next:=ladder_deck
+	var high:=Vector3(ladder_water.x,ladder_deck.y,ladder_water.z)
+	if climb_age<.21:next=climb_start.lerp(ladder_water,smoothstep(0.0,.21,climb_age))
+	elif climb_age<.77:next=ladder_water.lerp(high,smoothstep(.21,.77,climb_age))
+	else:next=high.lerp(ladder_deck,smoothstep(.77,1.13,climb_age))
+	actor.rotation.y=PI
+	var motion:=next-actor.global_position
+	if motion.length_squared()>1e-6:
+		if actor.move_and_collide(motion):
+			climb_age=-1.0
+			actor.velocity=Vector3.ZERO
+			return true
+	if climb_age>=1.13:
+		climb_age=-1.0
+		swimming=false
+		actor.velocity=Vector3.ZERO
+	return true
 
 func configure(sea_y: float, is_water: Callable, shore_height: Callable, spawn_world: Vector3, yaw := 0.0, asset:=SPEEDBOAT, hull_size:=Vector2(2.26,7.9)) -> bool:
 	hull_half_width=hull_size.x/2.0
@@ -83,7 +131,15 @@ func can_board(actor: CharacterBody3D) -> bool:
 	if not marine_ready or aboard or absf(boat_speed) > 1.1:
 		return false
 	var rel := boat.to_local(actor.global_position)
-	return absf(rel.x) < hull_half_width+1.74 and absf(rel.z) < hull_half_length+.8 and absf(rel.y) < 1.75
+	if absf(rel.x) > hull_half_width+1.74 or absf(rel.z) > hull_half_length+.8 or absf(rel.y) > 1.75:
+		return false
+	# The passenger needs a clear path to the hull, not just proximity through a wall.
+	var from := actor.global_position + Vector3.UP * .95
+	var to := boat.global_position + Vector3.UP * .58
+	var mask := actor.collision_mask if actor.collision_mask != 0 else 1
+	var blocked := boat.get_world_3d().direct_space_state.intersect_ray(
+		PhysicsRayQueryParameters3D.create(from, to, mask, [boat.get_rid(), actor.get_rid()]))
+	return blocked.is_empty()
 
 func toggle_boat(actor: CharacterBody3D) -> bool:
 	if not marine_ready:
@@ -123,11 +179,14 @@ func _disembark(actor: CharacterBody3D) -> void:
 	for fore in [0.0, -1.0, 1.0]:
 		for sign_x in [1.0, -1.0]:
 			var point:Vector3 = at + side * ((hull_half_width+.99) * sign_x) + forward * (2.4 * fore)
-			var ray := PhysicsRayQueryParameters3D.create(point + Vector3.UP*2.05, point + Vector3.DOWN * .43, _saved_mask, query.exclude)
+			# Probe from just above deck height down to the waterline. A roof or
+			# low bridge overhead must not be mistaken for a landing surface.
+			var ray := PhysicsRayQueryParameters3D.create(point + Vector3.UP*1.52, point + Vector3.DOWN * .52, _saved_mask, query.exclude)
 			var surface := state.intersect_ray(ray)
 			if not surface.is_empty():
 				var top:Vector3 = surface.position
-				if top.y >= _sea - .1 and surface.normal.y > .65:
+				var step_y := top.y - at.y
+				if step_y >= -.55 and top.y >= _sea - .1 and step_y <= 1.18 and surface.normal.y > .65:
 					query.transform = Transform3D(Basis.IDENTITY, top + Vector3.UP * .90)
 					if state.intersect_shape(query, 1).is_empty():
 						_exit_at(actor, top + Vector3.UP * .055, false)
@@ -158,7 +217,7 @@ func _animate_boat(dt: float, steer: float) -> void:
 	var roll := sin(_clock * 1.65) * .022 - steer * .12 * minf(absf(boat_speed)/TOP_SPEED, 1)
 	var pitch := sin(_clock * 1.28 + boat.position.x * .04) * .016 - .075 * clampf(boat_speed/TOP_SPEED, 0, 1)
 	_shell.rotation = _shell.rotation.lerp(Vector3(pitch, 0, roll), clampf(dt * 7, 0, 1))
-	_shell.position.y = .03 + sin(_clock * 1.6 + boat.position.z * .065) * .065
+	_shell.position.y = .03 + (float(wave_height.call(boat.global_position)) if wave_height.is_valid() else sin(_clock * 1.6 + boat.position.z * .065) * .065)
 
 func step_boat(actor: CharacterBody3D, dt: float, throttle: float, steer: float, brake: bool) -> void:
 	if not aboard or not marine_ready:
@@ -177,11 +236,28 @@ func step_boat(actor: CharacterBody3D, dt: float, throttle: float, steer: float,
 		var turned := Transform3D(Basis(Vector3.UP,wanted_yaw), point)
 		if not boat.test_move(turned, Vector3.ZERO, null, .001, true):
 			boat.rotation.y = wanted_yaw
-	var travel := boat.global_basis.z * boat_speed * dt
+	var forward := boat.global_basis.z
+	var travel := forward * boat_speed * dt
 	if not _hull_in_water(point + travel, boat.rotation.y):
-		boat_speed = 0
-	elif boat.move_and_collide(travel) != null:
-		boat_speed *= .20
+		# The shoreline is a hard edge: stop short instead of beaching the hull.
+		boat_speed = 0.0
+	else:
+		var hit := boat.move_and_collide(travel)
+		if hit != null:
+			var normal := hit.get_normal()
+			if normal.length_squared() > .01:
+				normal = normal.normalized()
+				var closing := -forward.dot(normal) * signf(boat_speed)
+				var remaining := hit.get_remainder().slide(normal)
+				if remaining.length_squared() > .00001 and _hull_in_water(boat.global_position + remaining, boat.rotation.y):
+					if boat.move_and_collide(remaining) != null:
+						remaining = Vector3.ZERO
+				# Damper only the component driving into the obstacle; glancing hits slide.
+				boat_speed *= clampf(1.0 - maxf(0.0, closing) * .78, .16, .86)
+				if absf(boat_speed) > 1.5 and normal.y > -.5 and closing > .55:
+					boat_speed *= .55
+				elif absf(boat_speed) < .08:
+					boat_speed = 0.0
 	boat.global_position.y = _sea + .08
 	actor.global_position = boat.global_position
 	actor.velocity = Vector3.ZERO
@@ -193,34 +269,41 @@ func _restore_swim_visual() -> void:
 		_swim_visual.rotation = _swim_visual_rotation
 
 func step_swimmer(actor: CharacterBody3D, dt: float, move: Vector3) -> bool:
+	if step_quay_ladder(actor,dt):return true
 	if not _water.is_valid() or aboard:
 		return false
 	var point := actor.global_position
-	if not swimming and (not _wet(point) or point.y > _sea + .20):
+	if not _wet(point):
+		if swimming:
+			swimming = false
+			_restore_swim_visual()
 		return false
-	if swimming and not _wet(point):
-		swimming = false
-		_restore_swim_visual()
+	if not swimming and point.y > _sea + .20:
 		return false
 	swimming = true
 	var direction := Vector3(move.x, 0, move.z).limit_length()
 	var next := point + direction * SWIM_SPEED * dt
+	var climb_target := -INF
 	if direction.length_squared() > .015:
 		actor.rotation.y = lerp_angle(actor.rotation.y, atan2(direction.x,direction.z), clampf(dt*8,0,1))
-		# A small probe lets a swimmer raise their feet while approaching a beach,
-		# but deliberately does not climb tall seawalls or teleport to the bank.
-		var probe := next + direction.normalized() * .32
+		# A forward probe lets a swimmer wade up a shallow shoreline bank, while
+		# deliberately refusing seawalls, docks and cliffs above wading height.
+		var probe := next + direction.normalized() * .46
 		if _height.is_valid():
 			var floor_y := float(_height.call(_xz(probe)))
-			if floor_y >= point.y - .14 and floor_y <= point.y + .42:
-				var raise := minf(floor_y + .055 - point.y, dt * 4.5)
-				if raise > 0 and not actor.test_move(actor.global_transform, Vector3.UP*raise):
-					actor.global_position.y += raise
+			if is_finite(floor_y) and floor_y <= _sea + .52 and floor_y >= point.y - .20 and floor_y <= point.y + .94:
+				climb_target = floor_y + .055
+				if climb_target > actor.global_position.y:
+					var raise := minf(climb_target - actor.global_position.y, dt * 5.0)
+					if raise > 0.0 and not actor.test_move(actor.global_transform, Vector3.UP * raise):
+						actor.global_position.y += raise
 	_clock += dt
 	var target_y := _sea - .51 + sin(_clock*3.6)*.028
 	var vertical := clampf((target_y - actor.global_position.y) * 7.0, -2.0, 3.8)
-	if actor.global_position.y > point.y:
-		vertical = maxf(vertical, 0.0)
+	if climb_target > -INF:
+		# Hold the step height while crossing the lip so buoyancy does not pull
+		# the capsule back down into the bank before its feet clear.
+		vertical = maxf(vertical, clampf((climb_target - actor.global_position.y) * 12.0, -3.2, 4.2))
 	actor.velocity = Vector3(direction.x*SWIM_SPEED, vertical, direction.z*SWIM_SPEED)
 	actor.move_and_slide()
 	if not _wet(actor.global_position) or (actor.is_on_floor() and actor.global_position.y>_sea+.13):
@@ -231,9 +314,11 @@ func step_swimmer(actor: CharacterBody3D, dt: float, move: Vector3) -> bool:
 		_swim_visual.rotation.x = lerpf(_swim_visual.rotation.x, effort*1.17, clampf(7*dt,0,1))
 		_swim_visual.rotation.z = sin(_clock * 5.0) * .065 * effort
 		_swim_visual.position = _swim_visual_position + Vector3(0,.20,-.52) * effort
+		if wave_height.is_valid():_swim_visual.position.y+=float(wave_height.call(actor.global_position))
 	return true
 
 func reset(actor: CharacterBody3D) -> void:
+	climb_age=-1.0
 	if aboard:
 		actor.collision_layer = _saved_layer
 		actor.collision_mask = _saved_mask

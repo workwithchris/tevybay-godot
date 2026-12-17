@@ -1,0 +1,41 @@
+{
+  "catalog": "https://tevy.dev",
+  "generated": "2026-11-10T00:00:00.000Z",
+  "vehicles": {
+    "flat-bottom-boat": {
+      "name": "Flat-Bottomed Boat",
+      "version": 1,
+      "license": "CC0-1.0",
+      "source": "https://tevy.dev/models/flat-bottom-boat/v1/lod1.glb",
+      "sha256": "d751782bcce976b3550d630f7a7bc5b93554256e812bbf9fb6345dbee96f75ed",
+      "lod": 1,
+      "triangles": 566,
+      "source_bytes": 274936,
+      "dims": [
+        1.25,
+        0.446,
+        3.573
+      ],
+      "parts": []
+    },
+    "personal-watercraft": {
+      "name": "Personal Watercraft",
+      "version": 1,
+      "license": "CC0-1.0",
+      "source": "https://tevy.dev/models/personal-watercraft/v1/lod1.glb",
+      "sha256": "08335461fdd06522f13454b6efe9023b2ae997bb814b7335071c4a22d2c73202",
+      "lod": 1,
+      "triangles": 5497,
+      "source_bytes": 470576,
+      "dims": [
+        1.279,
+        1.42,
+        3.612
+      ],
+      "parts": [
+        "handlebars",
+        "jet_nozzle"
+      ]
+    }
+  }
+}

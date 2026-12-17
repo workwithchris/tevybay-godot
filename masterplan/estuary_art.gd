@@ -204,11 +204,10 @@ func step(dt:float)->void:
 	var haze:=float(weather.index==2)
 	var is_night:=float(weather.night)
 	surface.set_shader_parameter("storminess",maxf(wet,haze*.49+float(weather.cold)*.32))
-	surface.set_shader_parameter("night",is_night)
+	surface.set_shader_parameter("night",float(weather.night_blend))
 	if int(weather.index)!=previous_state or night!=is_night:
 		previous_state=weather.index
 		night=is_night
-		sky.set_shader_parameter("night",night)
 		sky.set_shader_parameter("mist",[0.0,.75,.92,.66][previous_state])
 		if lamp_material:lamp_material.emission_energy_multiplier=2.4 if night>.5 else .15
 		for i in fixture_emission.size():
