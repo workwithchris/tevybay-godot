@@ -15,6 +15,34 @@ var bodies:Dictionary={}
 var pending:Dictionary={}
 var age:float=0.0
 var mount_counts:Dictionary={}
+var resume_counts:Dictionary={}
+var sleepers:Dictionary={}
+var reuse_estate:bool="--fleet-estate-reuse-qa" in OS.get_cmdline_user_args()
+
+func sleep(slug:String,body:CharacterBody3D)->void:
+	sleepers[slug]=[body,body.collision_layer,body.collision_mask]
+	body.hide()
+	body.collision_layer=0
+	body.collision_mask=0
+	body.velocity=Vector3.ZERO
+
+func reappear(game:Node3D,slug:String,pose:Vector3)->bool:
+	if not sleepers.has(slug):return false
+	var row:Array=sleepers[slug]
+	var body:CharacterBody3D=row[0]
+	sleepers.erase(slug)
+	if not is_instance_valid(body):return false
+	body.collision_layer=row[1]
+	body.collision_mask=row[2]
+	body.show()
+	bodies[slug]=body
+	if not game.land_vehicles.has(body):game.land_vehicles.append(body)
+	if game.native_graphics and game.native_graphics.vehicle_finish:game.native_graphics.vehicle_finish.attach_vehicle(body)
+	resume_counts[slug]=int(resume_counts.get(slug,0))+1
+	if absf(body.position.y-pose.y)>.38:
+		body.position.y=pose.y-.078
+		game.ground_vehicle_visual(body,1.0)
+	return true
 
 func setup()->void:
 	var raw:Variant=JSON.parse_string(FileAccess.get_file_as_string("res://data/fleet-pilot-assets.json"))
@@ -36,17 +64,20 @@ func tick(game:Node3D,focus:Vector3,dt:float)->void:
 			if metres>RETIRE_DISTANCE and existing!=game.sedan and not existing.get_meta("fleet_taken",false):
 				game.land_vehicles.erase(existing)
 				bodies.erase(slug)
-				existing.queue_free()
+				if reuse_estate and slug=="estate-car":sleep(slug,existing)
+				else:existing.queue_free()
 			continue
+		var cached:=sleepers.has(slug)
 		var asset:="res://assets/fleet/"+slug+".glb"
-		if metres<LOAD_DISTANCE and not pending.has(slug):
+		if not cached and metres<LOAD_DISTANCE and not pending.has(slug):
 			pending[slug]=ResourceLoader.load_threaded_request(asset,"PackedScene")==OK
-		if not pending.get(slug,false):continue
-		var status:=ResourceLoader.load_threaded_get_status(asset)
-		if status==ResourceLoader.THREAD_LOAD_FAILED:
-			pending[slug]=false
-			continue
-		if status!=ResourceLoader.THREAD_LOAD_LOADED:continue
+		if not cached:
+			if not pending.get(slug,false):continue
+			var status:=ResourceLoader.load_threaded_get_status(asset)
+			if status==ResourceLoader.THREAD_LOAD_FAILED:
+				pending[slug]=false
+				continue
+			if status!=ResourceLoader.THREAD_LOAD_LOADED:continue
 		var spec:Dictionary=specs[slug]
 		var size:Array=spec.dims
 		var dims:=Vector3(size[0],size[1],size[2])
@@ -54,7 +85,7 @@ func tick(game:Node3D,focus:Vector3,dt:float)->void:
 		# A request finished after the player left. Drain it instead of
 		# keeping a distant scene resource alive through the request.
 		if metres>=MOUNT_DISTANCE:
-			if metres>=LOAD_DISTANCE:
+			if metres>=LOAD_DISTANCE and not cached:
 				ResourceLoader.load_threaded_get(asset)
 				pending.erase(slug)
 			continue
@@ -68,6 +99,8 @@ func tick(game:Node3D,focus:Vector3,dt:float)->void:
 		check.transform=Transform3D(Basis(Vector3.UP,site[2]),pose+Vector3.UP*(dims.y*.5+.16))
 		check.collision_mask=1
 		if not game.get_world_3d().direct_space_state.intersect_shape(check,1).is_empty():continue
+		if cached and reappear(game,slug,pose):return
+		if cached:continue
 		var packed:=ResourceLoader.load_threaded_get(asset) as PackedScene
 		pending.erase(slug)
 		if packed==null:

@@ -61,6 +61,7 @@ func frame_summary(title:String)->void:
 	measured.append(timing)
 	if fleet_ab:
 		timing["fleet_mounts"]=world.fleet.mount_counts.duplicate() if world.fleet else {}
+		timing["fleet_resumes"]=world.fleet.resume_counts.duplicate() if world.fleet else {}
 	print("PILOT PACE ",JSON.stringify(timing))
 
 func run()->void:
@@ -111,6 +112,7 @@ func run()->void:
 		quit(3)
 		return
 	if "--final-visuals" in OS.get_cmdline_user_args():sample_name+="-Visual-Preview"
+	if "--fleet-estate-reuse-qa" in OS.get_cmdline_user_args():sample_name+="-EstateReuse"
 	if resolve!=2:sample_name+="-Resolve"+str(resolve)
 	world.job=2
 	world.destination=-1

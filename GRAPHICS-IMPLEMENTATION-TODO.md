@@ -166,7 +166,7 @@ Checked dusk scattering against real Sunport structures and a wet Civic road ang
 ## Continue from here
 
 - Keep regular High unchanged. For the tested lighter visual setup, run Bash on tools/play-light-visuals.sh inside the Godot project and select **High + Native (100%)** in G → Settings. Use V twice from the distant chase camera while driving the family sedan to enter the cab.
-- Fix the repeatable Civic return hitch in the full preview before promoting any heavy features. Same approximate position X 65.8 / Z −107 to −109 with clouds off, no SSR, no active fog, no HD backlog and no waiting main sector. Those observations do not identify a single cause. Follow the skyline/crowd ablations with diagnostics around visual instance mounting and first draw, then retest the full route.
+- The recurring Civic return stall was isolated to re-instantiating the parked estate car and removed in the tested reuse candidate. Keep --fleet-estate-reuse-qa optional until ordinary launch/shutdown, cache ownership and repeated route checks are clear. The next pacing bottleneck is the full preview's first traversal, still ~28.9 ms p99 despite clean returns. Capture first-draw/HD queues around the northbound departure before changing quality.
 - Complete remaining broad art/design items: renderer-level reflection release and richer water reflection/wake support, more authored façade/prop/crowd coverage, wider interiors/post, human eye/hair/skin and moving foot locks. Current release flow remains an optional source checkpoint, not a Godot build export or publish. Keep final benchmark after implementation/functional QA in each pass.
 
 ## Dec 17 final benchmark for this pass
@@ -192,3 +192,16 @@ Apple M2 MacBook Pro, Metal Forward+, output **1920×1080**, rainy Sunport → C
 Use **lighter High** for this Mac: façade/paint improvements, animated shallow water, distant trees/banners and sedan cab; the expensive additions remain separately opt-in. The lighter setup averaged about 60 twice and stayed under the pacing thresholds. Ultra did not pass the first-leg pacing target. The full preview did not pass pacing even with upscaling. Turning off volumetric clouds and then the skyline shortened the observed return pause on these single screening runs but did not remove it and does not establish cause. Removing crowds, local probes or dynamic road wear in each screening configuration did not eliminate the same return hitch. Next instrument the runtime phases around X 65.8, Z −106 to −109 and distinguish game tick cost from Metal render/driver work before tuning again. Largest sampled texture counter across all configurations was about 672 MB on this route; that is a renderer counter at sampled frames, not a peak GPU allocation or whole-map memory result.
 
 The registered activity has separate photos/clips of real scenes. Reproduce the six main trials with Bash on tools/run_graphics_release_check.sh after closing other game windows. Present cadence was capped near 60; the test does not measure uncapped maximum FPS.
+
+
+### Civic hitch isolated and removed in a bounded candidate
+
+The first detailed trace put 68.18 ms of one 107 ms return frame into the traffic/pedestrian/vehicle update window; the split trace put 34.12 ms into the fleet path, not traffic, pedestrians, parked grounding, or sector loading. The matched comparison confirmed that the estate car mounted twice and the second mount consumed 65.59 ms at X 65.8, Z −107.5. Optional --fleet-estate-reuse-qa caches just that unclaimed estate. The cached car is hidden and non-colliding, and normal gameplay cannot interact with it until it returns. Live lifecycle QA verified the exact same body, unchanged transform and restored collision, plus a user-driven car left alone. That targeted lifecycle script emitted one generic ObjectDB warning at exit; the two route runs did not report that warning, so keep the fix opt-in pending normal launch/shutdown certification.
+
+| Quick matched A/B and final repeat, FSR 2 Q 1080p output | First FPS / p99 / longest | Return FPS / p99 / longest |
+| --- | --- | --- |
+| Flat clouds/no skyline, estate rebuilt (control) | 59.80 / 27.03 / 49.85 ms | 59.32 / 20.65 / 110.76 ms |
+| Identical settings, estate reused | 59.56 / 28.89 / 44.83 ms | 60.01 / 20.22 / 35.68 ms |
+| All visual previews on, estate reused | 59.53 / 28.91 / 45.42 ms | 59.81 / 20.93 / 40.82 ms |
+
+Both reuse runs showed one initial estate mount and one cached resumption; no frame exceeded 50 ms on either leg. The full preview's first-leg p99 still exceeds 22 ms. Do not describe it as a locked 60 FPS preset. The lighter High launcher remains the recommended play setup.
